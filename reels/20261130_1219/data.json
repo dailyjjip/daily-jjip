@@ -1,0 +1,91 @@
+{
+ "category": "사회",
+ "kicker": "AI 커닝 수석, 자수 후 영장",
+ "headline": "자수했는데 구속영장?",
+ "big_number": "수정테이프",
+ "big_label": "여기에 카메라가 있었다",
+ "what": [
+  "세무사 시험 수석 한모(34)씨가 AI 커닝을 자수했다.",
+  "경찰 신청에 이어 30일 공소청이 구속영장을 청구했다.",
+  "이유는 공정성 훼손과 일부 파손된 증거 장비다."
+ ],
+ "numbers": [
+  {
+   "value": "7쪽",
+   "label": "자수서 분량"
+  },
+  {
+   "value": "9일",
+   "label": "조사 후 영장까지"
+  },
+  {
+   "value": "3월",
+   "label": "회계사 시험도 시도"
+  }
+ ],
+ "details": [
+  {
+   "head": "수정테이프 속 카메라",
+   "body": "수정테이프에 숨긴 카메라로 문제를 찍어 집 노트북 AI에 보냈다."
+  },
+  {
+   "head": "답은 옷 안 모니터로",
+   "body": "AI가 푼 답은 옷 안쪽 초소형 모니터로 확인했다. 감독관은 몰랐다."
+  },
+  {
+   "head": "자수에도 영장 이유",
+   "body": "장비 일부가 파손돼 증거인멸·도주 우려가 있다고 봤다."
+  }
+ ],
+ "points": [
+  "AI 커닝, 수정테이프에 숨겼다",
+  "자수해도 영장, 쟁점은 증거",
+  "수험 공정성 점검이 숙제"
+ ],
+ "watch": [
+  {
+   "head": "동일 장비 시연",
+   "body": "경찰이 같은 장비를 사서 수법 재현을 준비 중이다."
+  },
+  {
+   "head": "영장 심사 결과",
+   "body": "법원 심사에서 구속 여부가 갈린다."
+  }
+ ],
+ "oneliner": "AI보다 느린 건 감독 체계",
+ "debate": {
+  "question": "자수한 AI 커닝, 구속이 맞나?",
+  "a": "자수 참작",
+  "b": "구속 수사"
+ },
+ "image_queries": [
+  "exam hall students desks",
+  "correction tape tiny camera"
+ ],
+ "caption": "세무사 시험 AI 부정행위 자수 사건이 구속영장 청구로 번졌습니다. 수석 합격자 한모(34)씨는 수정테이프에 숨긴 초소형 카메라와 생성형 AI로 시험을 치렀다고 자수서에 적었습니다. 그런데도 경찰과 공소청은 공정성 훼손과 일부 파손된 증거를 이유로 구속이 필요하다고 봤습니다. 자수한 사람에게 구속이 맞는지 여러분의 생각을 댓글로 남겨주세요. 저장해 두고 결과가 나오면 다시 확인하세요.",
+ "hashtags": [
+  "#세무사시험",
+  "#AI부정행위",
+  "#구속영장",
+  "#수험생"
+ ],
+ "sources": [
+  "파이낸셜뉴스",
+  "헤럴드경제",
+  "뉴스1"
+ ],
+ "topic_key": "세무사 AI 커닝",
+ "source_title": "공소청, 'AI 부정행위' 세무사 수석 합격자 구속영장 청구 - MBC 뉴스",
+ "source_link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9pQlQ5dXo4ekM5YlVnN3Z1MURYNTgzNXlQZU03TVlfQmFvdkNhZC1aSUV0VjE5S2JtQ0w2R24zcEVSN0YyREk0d1pTM1htQ21iOGt4anFMYTRCNEdydDlvZkp0V1BRczhfX1dmZGlJNlpqUUFabEZJ0gF3QVVfeXFMUEw4dXZWV2hsWllfYTY3bXM2dzJOVGJpODJkNkJ5ak1rYTgxbjdoM1hVT0ZuZ0kxb2N2azFVZEpQdXBDNFpBb1dySEk0dmE5SUR6bnZ5TW11bzVZNU1IekFGMUlOYzVwVlE0amRmbFZSUWw4UF9TYXM?oc=5",
+ "stamp": "20261130_1219",
+ "issue_no": 136,
+ "review": [
+  {
+   "cover_ok": true,
+   "body_ok": true,
+   "text_ok": true,
+   "banned": false,
+   "issues": []
+  }
+ ]
+}
