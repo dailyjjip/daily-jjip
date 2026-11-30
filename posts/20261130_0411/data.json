@@ -1,0 +1,108 @@
+{
+ "category": "경제",
+ "kicker": "같은 돈줄, 다른 성적표",
+ "headline": "돈은 은행이 대고, 웃는 건 증권사",
+ "big_number": "0.25%",
+ "big_label": "시총 대비 약정 비중",
+ "what": [
+  "30일 코스피가 장중 3%대 올라 5천피를 되찾았다.",
+  "증안펀드 납입이 시작됐고 증액에도 뜻을 모았다. 규모는 미정이다.",
+  "그런데 지난주 은행주는 3.6% 빠졌고 증권주는 뛰었다."
+ ],
+ "numbers": [
+  {
+   "value": "4.7조",
+   "label": "5대 금융 기존 약정"
+  },
+  {
+   "value": "0.25%",
+   "label": "시총 대비 비중"
+  },
+  {
+   "value": "-3.6%",
+   "label": "지난주 은행주"
+  }
+ ],
+ "details": [
+  {
+   "head": "돈줄은 은행",
+   "body": "5대 금융 약정은 4.7조원이다. 이를 10조원으로 늘리는 안이 거론된다."
+  },
+  {
+   "head": "약정만 해도 부담",
+   "body": "위험가중치가 약정 때는 40%다. 실제로 돈을 넣으면 100%로 뛴다."
+  },
+  {
+   "head": "증권주는 호재",
+   "body": "오전 9시16분 기준 미래에셋증권 +7.8%, 키움증권 +6.9%."
+  }
+ ],
+ "points": [
+  "증안펀드 확대, 증시엔 안전판",
+  "증권주는 수혜, 은행은 자본 부담",
+  "규모 미정, 위험가중치가 변수"
+ ],
+ "watch": [
+  {
+   "head": "증액 최종 규모",
+   "body": "20조 안팎이 거론되지만 확정 전이다. 산은·협회가 세부안을 짠다."
+  },
+  {
+   "head": "위험가중치 완화",
+   "body": "정부가 규제 완화를 지원하기로 했다. 완화 폭이 은행주의 변수다."
+  }
+ ],
+ "oneliner": "방패는 은행이 들고, 박수는 증권이 받는다",
+ "debate": {
+  "question": "증안펀드 믿고 지금 매수?",
+  "a": "지금 담는다",
+  "b": "일단 지켜본다"
+ },
+ "image_queries": [
+  "korea stock exchange trading screen",
+  "seoul bank building financial district"
+ ],
+ "caption": "증안펀드 확대, 왜 증권주만 뛰고 은행주는 주춤할까요? 30일 코스피는 증안펀드 기대감에 장중 5천피를 되찾았습니다. 하지만 돈을 대야 하는 은행은 위험가중치와 자본비율 부담이 걸려 있습니다. 5대 금융 기존 약정은 4.7조원이고, 증액 규모와 규제 완화 폭이 앞으로의 분수령입니다. 나중에 다시 보려면 저장하고, 투자하는 친구에게 공유해 보세요.",
+ "hashtags": [
+  "#증안펀드",
+  "#코스피",
+  "#은행주",
+  "#증권주"
+ ],
+ "sources": [
+  "아시아경제",
+  "한국경제",
+  "한국정경신문"
+ ],
+ "topic_key": "증안펀드 확대",
+ "source_title": "증권·은행 같이 돈대는 증안펀드…증권주 뛰고 은행주 주춤한 이유는 - 연합인포맥스",
+ "source_link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1RY1l1VngxWmlTUTFqcnExZmNEeGtiZy1UVHlPQVQxOG9NbzVERFVfTTJnMm16YXZuanhuZE4yZmMtWmxrZGtuRmNZdU5GMk1fVVFsOFJiT0s2U2FQVFh5bkpCc2hmMEZlNVFMcF9nb1Y?oc=5",
+ "stamp": "20261130_0411",
+ "issue_no": 135,
+ "review": [
+  {
+   "cover_ok": true,
+   "body_ok": true,
+   "text_ok": false,
+   "banned": false,
+   "issues": [
+    "3장 '기존 약정 규모 10.7조'와 세부 내용의 '5대 금융 약정은 4.7조원'이 서로 모순됩니다. 기존 규모 수치를 하나로 맞춰야 합니다."
+   ]
+  },
+  {
+   "cover_ok": true,
+   "body_ok": true,
+   "text_ok": true,
+   "banned": false,
+   "issues": []
+  }
+ ],
+ "images": [
+  "20261130_0411/01.jpg",
+  "20261130_0411/02.jpg",
+  "20261130_0411/03.jpg",
+  "20261130_0411/04.jpg",
+  "20261130_0411/05.jpg",
+  "20261130_0411/06.jpg"
+ ]
+}
