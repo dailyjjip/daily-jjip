@@ -1,0 +1,99 @@
+{
+  "category": "연예",
+  "kicker": "AI 음방 1위 논란",
+  "headline": "음반·투표 0점인데 1위",
+  "big_number": "4883점",
+  "big_label": "AI곡 온라인 음원 점수",
+  "what": [
+    "AI로 만든 머무르 곡이 인기가요 1위에 올랐다.",
+    "아일릿과 투모로우바이투게더를 제쳤다.",
+    "김재중이 'AI의 자격'을 공개 질문하며 논란이 번졌다."
+  ],
+  "numbers": [
+    {
+      "value": "4883점",
+      "label": "온라인 음원 점수"
+    },
+    {
+      "value": "0점",
+      "label": "음반·SNS·실시간"
+    },
+    {
+      "value": "11/13",
+      "label": "AI곡 첫 멜론 1위"
+    }
+  ],
+  "details": [
+    {
+      "head": "점수표의 구조",
+      "body": "음원 비중이 50%. 팬 투표가 0점이어도 음원만으로 정상에 섰다."
+    },
+    {
+      "head": "작사는 사람, 노래는 AI",
+      "body": "가사는 머무르가 직접 쓰고 가창은 AI, 믹싱·마스터링은 사람이 맡았다."
+    },
+    {
+      "head": "앙코르 없는 1위",
+      "body": "관례인 1위 앙코르 무대 없이 방송이 끝났다."
+    }
+  ],
+  "points": [
+    "AI곡이 지상파 1위에 올랐다",
+    "음원 점수가 순위를 갈랐다",
+    "김재중 발언에 찬반이 갈렸다"
+  ],
+  "watch": [
+    {
+      "head": "AI 곡 별도 기준",
+      "body": "방송 순위에서 AI 곡을 따로 다룰지 업계 논의가 쟁점"
+    },
+    {
+      "head": "저작권 기준",
+      "body": "음저협 회원 47%가 AI로 창작, 저작권 기준 마련 속도"
+    }
+  ],
+  "oneliner": "트로피는 점수표만 보고 줬다",
+  "debate": {
+    "question": "AI 곡의 음방 1위, 인정?",
+    "a": "인정한다",
+    "b": "별도 기준 필요"
+  },
+  "image_queries": [
+    "television music show stage",
+    "listening headphones smartphone streaming"
+  ],
+  "caption": "AI 노래 인기가요 1위 논란, 점수표부터 뜯어봤습니다. 음반·SNS·실시간 투표는 0점이었지만 온라인 음원 4883점으로 정상에 올랐고, 김재중의 문제 제기에 찬반이 갈렸습니다. 가사는 사람이 썼고 노래는 AI가 불렀다는 점이 논쟁의 핵심입니다. 나중에 다시 보도록 저장하고, 친구와 생각을 나눠보세요.",
+  "hashtags": [
+    "#AI음악",
+    "#인기가요",
+    "#김재중",
+    "#머무르"
+  ],
+  "sources": [
+    "경향신문",
+    "헤럴드경제",
+    "인사이트"
+  ],
+  "topic_key": "AI 곡 인기가요 1위",
+  "source_title": "김재중, 지상파 1위 AI 곡에 소신발언…“휴머노이드에 노벨상 줘야 하나” - 한겨레",
+  "source_link": "https://news.google.com/rss/articles/CBMickFVX3lxTE83STJIRlBTZl85WEhMRDlsaHBxcm5rY19rclY1MWtNRnZJU3ZGaEU3Zm4xbWpMNHlMeEI4MnF4ekUwWFRhQWlmZkdYWFRvX0d4YW8zSlJNMlZmYVMxbWpHMklmR3dRTUYzOG9HUFNxV2xDdw?oc=5",
+  "stamp": "20261130_1332",
+  "issue_no": 136,
+  "review": [
+    {
+      "cover_ok": true,
+      "body_ok": true,
+      "text_ok": true,
+      "banned": false,
+      "issues": []
+    }
+  ],
+  "images": [
+    "20261130_1332/01.jpg",
+    "20261130_1332/02.jpg",
+    "20261130_1332/03.jpg",
+    "20261130_1332/04.jpg",
+    "20261130_1332/05.jpg",
+    "20261130_1332/06.jpg"
+  ]
+}
