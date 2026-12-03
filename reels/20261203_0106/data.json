@@ -1,0 +1,103 @@
+{
+ "category": "경제",
+ "kicker": "정년 65세 법안, 3일 발의",
+ "headline": "정년 올라도 퇴직자 0명인 해가 5번",
+ "big_number": "5번",
+ "big_label": "정년퇴직 0명인 해",
+ "what": [
+  "정년을 2037년까지 65세로 올리는 법안이 3일 발의된다.",
+  "노사의 1년 8개월 협의는 합의 없이 끝났다.",
+  "2029년 61세부터 2년마다 한 살씩 오른다."
+ ],
+ "numbers": [
+  {
+   "value": "60→65세",
+   "label": "법정 정년 변화"
+  },
+  {
+   "value": "16건",
+   "label": "계류 중 관련 법안"
+  },
+  {
+   "value": "30.2조",
+   "label": "일괄연장 인건비"
+  }
+ ],
+ "details": [
+  {
+   "head": "계단식 연장",
+   "body": "2029년 61세, 2031년 62세… 2037년 65세에 도달한다."
+  },
+  {
+   "head": "퇴직자 없는 해",
+   "body": "단계 상향이 시작되는 다섯 해엔 정년퇴직자가 없다는 지적이 나온다."
+  },
+  {
+   "head": "엇갈린 셈법",
+   "body": "노동계는 즉각 상향, 경영계는 재고용과 임금체계 개편을 우선 요구한다."
+  }
+ ],
+ "points": [
+  "법정 정년 60→65세, 2037년 목표",
+  "노사 합의 없이 입법 단계로",
+  "청년 일자리 우려가 최대 변수"
+ ],
+ "watch": [
+  {
+   "head": "연내 처리 여부",
+   "body": "기후노동위가 계류 법안 16건과 병합 심사한다. 연내 처리가 관건이다."
+  },
+  {
+   "head": "청년 상생 대책",
+   "body": "정부는 범정부 추진단을 꾸려 청년 고용 영향을 점검할 예정이다."
+  }
+ ],
+ "oneliner": "정년 논쟁의 진짜 변수는 입구, 신규 채용",
+ "debate": {
+  "question": "정년 65세, 먼저 할 일은?",
+  "a": "정년부터 연장",
+  "b": "임금·청년 대책 먼저"
+ },
+ "image_queries": [
+  "senior office worker desk",
+  "young job seekers resume interview"
+ ],
+ "caption": "정년 65세 연장 법안이 청년 일자리에 미칠 영향이 궁금하다면 이 카드를 보세요. 법정 정년을 2037년까지 65세로 올리는 법안이 3일 발의될 예정입니다. 2029년 61세부터 2년마다 한 살씩 오르는 구조인데, 1년 8개월의 노사 협의는 합의 없이 끝났습니다. 단계 상향이 시작되는 해마다 정년퇴직자가 없다는 지적과 청년 채용 위축 우려가 맞서고 있습니다. 나중에 다시 보려면 저장하고, 같이 얘기해 볼 사람에게 공유하세요.",
+ "hashtags": [
+  "#정년연장",
+  "#65세정년",
+  "#청년일자리",
+  "#정년65세"
+ ],
+ "sources": [
+  "파이낸셜뉴스",
+  "헤럴드경제",
+  "쿠키뉴스"
+ ],
+ "topic_key": "정년 65세 연장",
+ "source_title": "2037년 정년 65세 로드맵 제시…노사 합의 불발에 與입법 추진 - 연합뉴스",
+ "source_link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBWNGZxV0R3TFBEN3BhQmZHRU00QTRDVEtDWVJCYks2d0FuZXA2SXZCV3NYMVJDbWxWaVhzVWh4RWlESXlSb083c213VDdqQkZKQl9jOTdXYUN2VzTSAWBBVV95cUxNMjZpNEdlRlVZWmZoTE53Z2FjcDQ2eGVzMGVVRUtyMEFnRF9VYWxMbGhIcHEzcVN4R3VPVVBLallvd2RFVnZha2YxYTNsZEpnLXhUQTBfT2NxT0J4b1MtYTU?oc=5",
+ "stamp": "20261203_0106",
+ "issue_no": 140,
+ "review": [
+  {
+   "cover_ok": false,
+   "body_ok": false,
+   "text_ok": false,
+   "banned": false,
+   "issues": [
+    "표지와 본문 사진은 회의 중인 남녀를 찍은 일반 스톡 사진으로, 정년 연장이나 노사 협의를 직접 보여주지 않아 기사 주제와의 연결이 약함(엉뚱한 인물 사진에 가까움)",
+    "본문 2장 사진도 같은 스톡 사진이라 같은 이유로 주제 연관성이 부족함",
+    "캡션의 '여당이 3일 ... 발의합니다'는 원문 요약(법안이 3일 발의된다)에 없는 발의 주체를 단정한 표현이며, 정당 귀속이 확인되지 않음",
+    "법정 정년 연장 법안은 정책·입법 논쟁이라 정치적 쟁점 성격이 있어, 발의 주체 표기 등 정치 관련 표현을 정리할 필요가 있음"
+   ]
+  },
+  {
+   "cover_ok": true,
+   "body_ok": true,
+   "text_ok": true,
+   "banned": false,
+   "issues": []
+  }
+ ]
+}
