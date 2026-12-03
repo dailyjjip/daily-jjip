@@ -1,0 +1,119 @@
+{
+ "category": "경제",
+ "kicker": "비트코인 하루 -11%",
+ "headline": "위협은 이론인데, 하루 만에 11%가 날아갔다",
+ "big_number": "-11.9%",
+ "big_label": "비트코인 하루 낙폭",
+ "what": [
+  "빅테크 8곳이 암호체계를 서둘러 바꾸라는 공동성명을 냈다.",
+  "NSA도 AI 기업 발견을 근거로 전환 가속을 권고했다.",
+  "비트코인은 하루 만에 5만2천달러대로 밀려났다."
+ ],
+ "numbers": [
+  {
+   "value": "11.9%",
+   "label": "비트코인 하루 낙폭"
+  },
+  {
+   "value": "8곳",
+   "label": "공동성명 참여 기업"
+  },
+  {
+   "value": "1000억$",
+   "label": "코인 시총 증발"
+  }
+ ],
+ "details": [
+  {
+   "head": "성명의 출발점",
+   "body": "앤트로픽이 11월 30일 격자 기반 암호의 이론적 약점을 공개했다."
+  },
+  {
+   "head": "정부도 가세",
+   "body": "NSA가 12월 2일 양자내성암호로 즉시 전환하라고 권고했다."
+  },
+  {
+   "head": "그런데 반전",
+   "body": "미 정부도 업계도 비트코인에 즉각 위협은 없다고 밝혔다."
+  }
+ ],
+ "points": [
+  "위협은 이론, 충격은 가격이 먼저",
+  "급락 원인은 아직 가설 단계",
+  "암호 교체 요구는 오히려 가속"
+ ],
+ "watch": [
+  {
+   "head": "비트코인 업그레이드",
+   "body": "BIP-360 등 양자내성 전환안이 구체화될지가 변수다."
+  },
+  {
+   "head": "이더리움 전환 일정",
+   "body": "이더리움재단은 2027년 말까지 양자내성 보안에 총력을 기울이겠다고 밝혔다."
+  }
+ ],
+ "oneliner": "공포의 출처는 해킹보다 교체 일정표일 가능성",
+ "debate": {
+  "question": "급락한 비트코인, 사겠어요?",
+  "a": "저가 매수",
+  "b": "더 지켜본다"
+ },
+ "image_queries": [
+  "bitcoin price chart crash",
+  "data center server cybersecurity encryption"
+ ],
+ "caption": "비트코인이 하루 만에 11% 넘게 떨어져 5만2천달러대까지 밀렸습니다. 같은 시기 빅테크 8곳이 양자내성암호로의 신속한 전환을 촉구했는데, 이것이 하락의 원인인지는 확인되지 않았습니다. 미 정부와 가상자산 업계는 당장 비트코인을 위협하는 수준은 아니라고 설명합니다. 하락이 암호 교체 경고 때문인지 다른 요인인지 직접 판단해 보고, 저장해 두고 다음 소식과 비교해 보세요.",
+ "hashtags": [
+  "#비트코인",
+  "#비트코인급락",
+  "#양자내성암호",
+  "#가상자산"
+ ],
+ "sources": [
+  "아주경제",
+  "미주한국일보",
+  "AI타임스"
+ ],
+ "topic_key": "비트코인 양자암호 급락",
+ "source_title": "비트코인, 빅테크 성명에 11%대 급락…5만2천달러대로 '뚝' - 연합뉴스",
+ "source_link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4xNmIyTUwzV1pfMXVYYmwySHRURGJ2Xy1nS2o3NklwR0Q1ZkZ6QmhPcmxvcXpJUURWUm9ubTNucl9VN2xuU0R6ODVtaDJOcDU2dFM5MjFxN3dxTUXSAWBBVV95cUxOR2NpV2FXdHh0TG5MVG1nXzZIM29zMzN5dzFodHBnT1JneHRWOUVHajdoSmNzcDBKQ3NwNG1vak9XUGNrREUwOFJITllRV2hLRUpkTUlPNU9DVVgzQl82UW0?oc=5",
+ "stamp": "20261203_2206",
+ "issue_no": 141,
+ "review": [
+  {
+   "cover_ok": true,
+   "body_ok": true,
+   "text_ok": false,
+   "banned": false,
+   "issues": [
+    "3번 카드 'WATCH NEXT'의 '이더리움재단은 2027년 말까지 양자내성 보안에 총력을 밝혔다'는 서술어가 빠진 비문이라 의미가 불완전하다('총력을 기울이겠다고 밝혔다'가 맞다).",
+    "캡션의 '오픈AI·구글·애플 등 빅테크 8곳'은 게시물 데이터에 없는 구체적 기업명이며, 참여 기업을 특정한 근거가 문구에 없어 확인되지 않은 내용을 사실처럼 단정하고 있다."
+   ]
+  },
+  {
+   "cover_ok": true,
+   "body_ok": true,
+   "text_ok": false,
+   "banned": false,
+   "issues": [
+    "캡션이 '비트코인 급락 이유, 핵심은 ... 암호 교체 경고입니다'라고 단정하지만, 3장은 미 정부와 업계가 비트코인에 즉각 위협은 없다고 밝혔다고 하고, 4장도 '비트코인 직접 영향은 없다는 해석'이라고 적어 본문과 모순되거나 확인되지 않은 인과관계를 사실처럼 단정한 것입니다.",
+    "캡션의 '촉구한 직후 ... 떨어져'라는 시간 순서가 급락 원인을 뒷받침하는 것처럼 읽히지만, 원인과의 연결은 확인되지 않았습니다. '공포는 해킹이 아닌 일정표에서 왔다'(5장)도 같은 단정입니다. 원인을 가설로 표현하도록 수정해야 합니다."
+   ]
+  },
+  {
+   "cover_ok": true,
+   "body_ok": true,
+   "text_ok": true,
+   "banned": false,
+   "issues": []
+  }
+ ],
+ "images": [
+  "20261203_2206/01.jpg",
+  "20261203_2206/02.jpg",
+  "20261203_2206/03.jpg",
+  "20261203_2206/04.jpg",
+  "20261203_2206/05.jpg",
+  "20261203_2206/06.jpg"
+ ]
+}
