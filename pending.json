@@ -1,0 +1,108 @@
+{
+  "category": "경제",
+  "kicker": "5차 철도망 공개",
+  "headline": "강남 18분, 아직은 계획 속 숫자",
+  "big_number": "103.6조",
+  "big_label": "5차 철도망 신규 사업비",
+  "what": [
+    "정부가 5차 국가철도망 수립안을 공개했다.",
+    "신규 사업비 103.6조, 4차의 2.4배 규모다.",
+    "GTX-D·E·F가 새로 담겼고 고시는 연내 예정이다."
+  ],
+  "numbers": [
+    {
+      "value": "55→18분",
+      "label": "부천~강남 통행시간"
+    },
+    {
+      "value": "21.6조",
+      "label": "GTX-D·E·F 배정"
+    },
+    {
+      "value": "75개",
+      "label": "새로 담긴 신규 사업"
+    }
+  ],
+  "details": [
+    {
+      "head": "출퇴근 시간표",
+      "body": "송파~화성 66→36분, 김포~강동 78→35분 전망."
+    },
+    {
+      "head": "돈은 어디로",
+      "body": "수도권 35.9조, 비수도권 53.7조, 전국권 14조로 나뉜다."
+    },
+    {
+      "head": "신도시 교통 대책",
+      "body": "계양·대장·교산 수요 반영, 위례신사선 하남 연장 14.3조."
+    }
+  ],
+  "points": [
+    "신규 사업비 103.6조, 4차의 2.4배",
+    "부천~강남 55분→18분 전망",
+    "확정·고시는 연내 예정"
+  ],
+  "watch": [
+    {
+      "head": "연내 확정·고시",
+      "body": "공청회 의견과 관계기관 협의, 철도산업위 심의를 거친다."
+    },
+    {
+      "head": "예타 등 후속 절차",
+      "body": "국토부는 사전타당성조사와 예타를 서두르겠다고 밝혔다."
+    }
+  ],
+  "oneliner": "18분은 도착 시간이 아닌 계획값이다.",
+  "debate": {
+    "question": "계획 단계 GTX 역세권, 지금 살까?",
+    "a": "계획 단계라도 선점",
+    "b": "착공 확정 후 판단"
+  },
+  "image_queries": [
+    "Seoul GTX train station platform",
+    "Korean commuters subway rush hour"
+  ],
+  "caption": "5차 국가철도망 GTX-D·E·F 신설 소식, 부천~강남 18분이 정말 가능할까요? 정부는 향후 10년간 신규 철도 사업에 103.6조 원을 투입하는 수립안을 공개했고, 이는 4차 계획 신규 사업비의 2.4배 규모입니다. 부천~강남은 55분에서 18분으로 줄어든다는 전망이지만, 아직은 계획 단계입니다. 확정·고시는 연내 예정이며, 예타 등 후속 절차를 지켜봐야 합니다. 내 출퇴근길이 달라질 수 있으니 저장해 두고 친구에게도 공유해 보세요.",
+  "hashtags": [
+    "#GTX",
+    "#국가철도망",
+    "#부동산",
+    "#출퇴근"
+  ],
+  "sources": [
+    "서울경제",
+    "파이낸셜뉴스",
+    "스페셜타임스"
+  ],
+  "topic_key": "5차 국가철도망 GTX",
+  "source_title": "부천서 강남까지 18분 등 GTX-D·E·F 신설, 서해안선 등 지역에도 새 철도 놓여 - 경향신문",
+  "source_link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB5WVJFd1RPQmtqbkd1NGRtdGdpeVpvZGJDLXMwN3dpYl9tU0xodm42WjlZX2UyWl9PV0V3a01ua3dNNlFjNWpRWDRtcFVZNXF4dmc5dlJ5MUM2QdIBX0FVX3lxTE1SVDRtdWh5WXlfcFlxS0tTWVJjWWtLeU1DY09OYTVJWEkzejFPS0pHQzNDVG0tZ2J6QXJsWk5fWGtKZ2VRX3Z6TDlLdUpVd3RIZ0Y5Mk1KX2prV1VrSWxN?oc=5",
+  "stamp": "20261204_0559",
+  "issue_no": 142,
+  "review": [
+    {
+      "cover_ok": true,
+      "body_ok": true,
+      "text_ok": false,
+      "banned": false,
+      "issues": [
+        "고시 시점 표기가 장마다 다르다: 2장은 '연내 고시 예정', 4장과 캡션 흐름은 '이달 중 확정·고시'로 적어 독자가 일정을 다르게 읽을 수 있다. 하나로 통일하거나 '연내'와 '이달 중'의 관계를 명확히 해야 한다."
+      ]
+    },
+    {
+      "cover_ok": true,
+      "body_ok": true,
+      "text_ok": true,
+      "banned": false,
+      "issues": []
+    }
+  ],
+  "images": [
+    "20261204_0559/01.jpg",
+    "20261204_0559/02.jpg",
+    "20261204_0559/03.jpg",
+    "20261204_0559/04.jpg",
+    "20261204_0559/05.jpg",
+    "20261204_0559/06.jpg"
+  ]
+}
