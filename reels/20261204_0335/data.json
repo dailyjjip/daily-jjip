@@ -1,0 +1,91 @@
+{
+ "category": "스포츠",
+ "kicker": "금메달 따도 군대?",
+ "headline": "금메달 따도 군대 가라?",
+ "big_number": "2/3",
+ "big_label": "특례 축소·폐지 응답",
+ "what": [
+  "병무청이 3일 병역특례 개선 연구 결과를 공개했다.",
+  "아시안게임은 특례 대상에서 빼자는 제안이 담겼다.",
+  "올림픽 동메달 이상 기준은 그대로 두자고 했다."
+ ],
+ "numbers": [
+  {
+   "value": "2/3",
+   "label": "축소·폐지 응답"
+  },
+  {
+   "value": "109명",
+   "label": "축구·야구 편입자"
+  },
+  {
+   "value": "35→24",
+   "label": "예술요원 대회 축소안"
+  }
+ ],
+ "details": [
+  {
+   "head": "발단은 한마디",
+   "body": "10월 아시안게임 금메달 직후 일부 선수의 병역 면제 발언이 비판을 불렀다."
+  },
+  {
+   "head": "대신 내놓은 보완책",
+   "body": "상무 활용으로 경력 단절을 줄이고, e스포츠·골프·바둑은 입영 연기 등 검토."
+  },
+  {
+   "head": "여론도 갈린다",
+   "body": "축소 38.5%, 폐지 후 지원 28.2%, 현행 유지 27.3%로 나뉘었다."
+  }
+ ],
+ "points": [
+  "아시안게임 특례 폐지 제안",
+  "올림픽 메달 기준은 유지",
+  "아직 확정된 정책은 아님"
+ ],
+ "watch": [
+  {
+   "head": "부처 협의 결과",
+   "body": "병무청이 국방부·문체부와 협의해 최종안을 정한다."
+  },
+  {
+   "head": "종목별 보완책",
+   "body": "e스포츠·골프·바둑 등 상무 밖 종목 대책이 쟁점이다."
+  }
+ ],
+ "oneliner": "논점은 면제가 아니라 '대체 경로'다",
+ "debate": {
+  "question": "금메달 병역특례, 유지 vs 폐지?",
+  "a": "기량 보상 유지",
+  "b": "형평성 위해 폐지"
+ },
+ "image_queries": [
+  "korean football gold medal",
+  "south korean soldiers marching"
+ ],
+ "caption": "아시안게임 병역특례 폐지 논의가 정부 연구용역에서 본격 제기됐습니다. 병무청 용역은 아시안게임 금메달을 특례 대상에서 빼고, 올림픽 동메달 이상 기준은 유지하자고 제안했어요. 다만 확정된 정책은 아니고, 국방부·문체부와 협의가 남아 있습니다. 여러분의 선택은 유지일까요, 폐지일까요? 저장해두고 댓글로 의견을 남겨주세요.",
+ "hashtags": [
+  "#병역특례",
+  "#아시안게임",
+  "#병무청",
+  "#체육요원"
+ ],
+ "sources": [
+  "뉴스핌",
+  "강원도민일보",
+  "머니투데이"
+ ],
+ "topic_key": "아시안게임 병역특례",
+ "source_title": "\"아시안게임 금메달 따도 병역특례 없다?\"...정부 연구용역 공개 - KBC광주방송",
+ "source_link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBDQlFBQ3hYaFBiYzlvWU1yU09xWWswakVWZWVsQnFPQV9jR3U5aWNPZXM0bHdTRGpXZ24zYXdOLTdIOXFJNE03Vng2RVlVeXZGSUxndVp0MkFSQXRJV1RIcDBn?oc=5",
+ "stamp": "20261204_0335",
+ "issue_no": 142,
+ "review": [
+  {
+   "cover_ok": true,
+   "body_ok": true,
+   "text_ok": true,
+   "banned": false,
+   "issues": []
+  }
+ ]
+}
