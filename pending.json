@@ -1,0 +1,110 @@
+{
+  "category": "경제",
+  "kicker": "코스피 하루 반전",
+  "headline": "장중 +3% 찍고 -5%로 추락",
+  "big_number": "-5.01%",
+  "big_label": "12월 4일 코스피 하락률",
+  "what": [
+    "6거래일 연속 오르던 코스피가 4일 급반전했다.",
+    "WSJ가 오픈AI 매출 정체를 보도하자 AI주가 흔들렸다.",
+    "코스피·코스닥 양 시장에 매도 사이드카가 발동됐다."
+  ],
+  "numbers": [
+    {
+      "value": "5241.55",
+      "label": "코스피 종가"
+    },
+    {
+      "value": "455.68p",
+      "label": "하루 고점·저점 차"
+    },
+    {
+      "value": "-5.92%",
+      "label": "코스닥 하락률"
+    }
+  ],
+  "details": [
+    {
+      "head": "+1.8%로 출발",
+      "body": "5619.51로 출발해 5682.55(+3%)까지 올랐다가 정오 전 하락 전환."
+    },
+    {
+      "head": "방아쇠는 오픈AI",
+      "body": "WSJ 보도: 연 매출 500억달러로 두 달 전과 비슷, 4Q 목표 난항."
+    },
+    {
+      "head": "투자자별 온도차",
+      "body": "외국인 코스피 9579억 순매도, 개인 코스닥 3035억 순매수."
+    }
+  ],
+  "points": [
+    "오전 +1.8% 출발, 장중 +3% 뒤 마감 -5%",
+    "트리거는 오픈AI 매출 정체",
+    "삼성전자·SK하이닉스 장중 6%대↓"
+  ],
+  "watch": [
+    {
+      "head": "엔비디아 보고서 9일",
+      "body": "분기보고서 제출이 9일로 미뤄져 반도체 투심의 변수다."
+    },
+    {
+      "head": "AI 수익성 논란",
+      "body": "오픈AI발 AI 투자 자금 우려가 이어질지 지켜볼 대목."
+    }
+  ],
+  "oneliner": "지수 수준보다 낙폭의 속도가 변수다",
+  "debate": {
+    "question": "급락한 날, 사시겠어요?",
+    "a": "저점 분할매수",
+    "b": "관망하며 대기"
+  },
+  "image_queries": [
+    "stock market red screen trader",
+    "Seoul stock exchange display board"
+  ],
+  "caption": "코스피 급락 이유가 궁금하다면 12월 4일 하루 흐름부터 보세요. 지수는 5619.51(약 +1.8%)로 출발해 장중 5682.55(+3%)까지 올랐지만, 오픈AI 매출 성장 둔화 보도가 나오자 5241.55로 마감했습니다. 하루 낙폭 -5.01%에 코스피·코스닥 매도 사이드카까지 겹쳤습니다. 투자 판단은 각자의 몫이니, 나중에 다시 보도록 저장하고 친구에게도 공유하세요.",
+  "hashtags": [
+    "#코스피",
+    "#코스피급락",
+    "#사이드카",
+    "#오픈AI"
+  ],
+  "sources": [
+    "한국경제",
+    "뉴스인사이드",
+    "굿모닝경제"
+  ],
+  "topic_key": "코스피 오픈AI 쇼크",
+  "source_title": "오픈AI·젠슨황 쇼크, 코스피 5600→5200↓… 코스닥은 매도 사이드카 - 머니투데이",
+  "source_link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1MMW1sWjNEeUNRZzZmb2FPZmtFOXZmMjdxSFpndzlpbnlLNnV0bk9ic19scmxIb3lyUy1WTWhhRVlLS3NTTEpuQ2pSNDVtM2ZfMEVUbDNPRm9tcHNpbTB1WHdteEt2NjJ60gFuQVVfeXFMUEZ5OF9FcG1TVUFwN3c0SnNCeklLeV81bzkyM2VQOVc3d0hsbW1uel9VNkp1Q21WMDlBaEItamJLR3VCbHBDcjVEbjBsRnJsd1lGbF9oNU5fWGNkRVl5QTNQMUdDQ2xuMEU1cUJjbWc?oc=5",
+  "stamp": "20261205_0417",
+  "issue_no": 143,
+  "review": [
+    {
+      "cover_ok": true,
+      "body_ok": true,
+      "text_ok": false,
+      "banned": false,
+      "issues": [
+        "제목·표지의 '+3%로 열고'가 본문 수치와 맞지 않음: 3장은 '5619.51로 출발'이라고 하는데, 직전 종가(약 5518)를 역산하면 시가는 약 +1.8%다. +3%는 5682.55 고점 부근에 해당한다.",
+        "4장 '오전 +3% 상승'도 같은 이유로 3장의 출발 수치와 모순된다.",
+        "두 장의 시가 표현이 서로 달라, 독자가 어느 쪽을 믿어야 할지 알 수 없다."
+      ]
+    },
+    {
+      "cover_ok": true,
+      "body_ok": true,
+      "text_ok": true,
+      "banned": false,
+      "issues": []
+    }
+  ],
+  "images": [
+    "20261205_0417/01.jpg",
+    "20261205_0417/02.jpg",
+    "20261205_0417/03.jpg",
+    "20261205_0417/04.jpg",
+    "20261205_0417/05.jpg",
+    "20261205_0417/06.jpg"
+  ]
+}
