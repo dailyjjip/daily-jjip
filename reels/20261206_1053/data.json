@@ -1,0 +1,104 @@
+{
+ "category": "사회",
+ "kicker": "내신냥이 파문 반전",
+ "headline": "1등급 인증 글, 학교는 '허위' 선언",
+ "big_number": "6일",
+ "big_label": "학교, 인증글 허위 확인 발표",
+ "what": [
+  "11월 30일, 커뮤니티에 '수학 빼고 올 1등급' 인증글이 올라왔다.",
+  "초소형 카메라를 머리카락에 고정했다는 수법도 공개됐다.",
+  "학교는 6일 이 글이 허위로 확인됐다고 밝혔고, 경찰은 수사를 이어간다."
+ ],
+ "numbers": [
+  {
+   "value": "11.30",
+   "label": "인증글 게시일"
+  },
+  {
+   "value": "금속탐지기",
+   "label": "도입 추진 중"
+  },
+  {
+   "value": "감독관 증원",
+   "label": "추진 과제"
+  }
+ ],
+ "details": [
+  {
+   "head": "글 하나, 반전",
+   "body": "학교는 게시글을 쓴 학생이 허위라고 스스로 밝혔다고 전했다."
+  },
+  {
+   "head": "아직 못 찾았다",
+   "body": "경찰은 게시자를 특정하지 못했고, 학교와 별개로 수사 중이다."
+  },
+  {
+   "head": "시험장 변화는 추진 단계",
+   "body": "금속탐지기 도입, 감독관 증원, 복장·필기구 제한을 추진하고 있다."
+  }
+ ],
+ "points": [
+  "학교는 인증글을 허위로 확인",
+  "경찰은 게시자 특정 전",
+  "시험장 감독 강화는 추진 단계"
+ ],
+ "watch": [
+  {
+   "head": "기말고사 현장",
+   "body": "금속탐지기 등 강화된 감독이 실제 적용될지가 관건이다."
+  },
+  {
+   "head": "작성자 신원",
+   "body": "경찰이 IP 추적 등으로 게시자를 특정할 수 있을지 관건이다."
+  }
+ ],
+ "oneliner": "사실 여부와 별개로, 불신은 남았다.",
+ "debate": {
+  "question": "내신 시험장에 금속탐지기, 찬성?",
+  "a": "안전장치",
+  "b": "과잉 대응"
+ },
+ "image_queries": [
+  "high school exam classroom students",
+  "student taking test proctor watching"
+ ],
+ "caption": "내신냥이 논란, 결국 어떻게 됐을까? 11월 30일 '수학 빼고 올 1등급'이라는 인증글이 올라와 경찰 수사까지 이어졌습니다. 학교는 6일 이 글이 허위로 확인됐다고 밝혔지만, 경찰은 게시자를 아직 특정하지 못해 수사를 계속합니다. 학교는 내신 시험장에 금속탐지기 도입과 감독관 증원을 추진하고 있습니다. 내신 시험 감독 강화에 대한 생각이 궁금하다면 저장하고 친구에게 공유해 보세요.",
+ "hashtags": [
+  "#내신냥이",
+  "#내신부정행위",
+  "#AI커닝",
+  "#기말고사"
+ ],
+ "sources": [
+  "한국경제",
+  "경향신문",
+  "파이낸셜뉴스"
+ ],
+ "topic_key": "내신냥이 부정행위 논란",
+ "source_title": "“머리에 카메라 숨겨 수학 外 전부 1등급”…‘내신냥이’ 수사 - 동아일보",
+ "source_link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE15ZmpIQjRyTFV3WVFRc0F5bnFjSEFlTHY5VzlxOTYwd19zSEFMTG1pZXpTeEM0MjZ1NUcyeVFpb2d4N2NvUnp4TGtIRVQtY1FLVXc5NW5mWDc4MHlUVU5La0FNd0lzOU5oRi1DZDhaSEpZeUNSQmfSAWZBVV95cUxObVp6SVloRUpaUXRRdVk3eU0xNk14X19kVHRYYkVZRE5Dcld6SG8xN0lQQlcyekt1SWhVelFmMXRYRDJvY3RZMU1IeU44aXZXdm1kc2VZblE1QUxhQ3o5VDVuRmhPc3c?oc=5",
+ "stamp": "20261206_1053",
+ "issue_no": 146,
+ "review": [
+  {
+   "cover_ok": false,
+   "body_ok": true,
+   "text_ok": false,
+   "banned": false,
+   "issues": [
+    "표지 사진은 카메라를 든 교복 차림 여학생의 일반 스톡 모델 사진이라 기사 내용과 직접 관계가 없고, 특정 학생이 부정행위자인 것처럼 연상될 수 있습니다.",
+    "표지의 '0점 · 적발 시 당일 전 과목'은 본문 어디에도 근거가 없는 규정을 사실처럼 단정한 것입니다.",
+    "'수능급 감독', '퇴학 최대 수위' 등 징계·감독 수준도 본문에 확인된 내용이 아닌데 사실처럼 제시되었습니다.",
+    "'시험장은 이미 달라졌다'와 '감독은 이미 강화'라고 단정하지만, 본문은 금속탐지기 도입·감독관 증원 등을 '추진한다'고 쓰고 있어 서로 모순됩니다.",
+    "캡션의 '기말고사 감독은 이미 ... 바뀌고 있습니다'와 '다음 주 기말고사에서 ... 가동된다'도 아직 확인되지 않은 일을 단정한 표현입니다."
+   ]
+  },
+  {
+   "cover_ok": true,
+   "body_ok": true,
+   "text_ok": true,
+   "banned": false,
+   "issues": []
+  }
+ ]
+}
