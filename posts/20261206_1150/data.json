@@ -1,0 +1,108 @@
+{
+ "category": "스포츠",
+ "kicker": "KBO FA 뒤집힌 계산",
+ "headline": "308억보다 195억이 비싸다",
+ "big_number": "48.75억",
+ "big_label": "원태인 연평균 역대 1위",
+ "what": [
+  "삼성이 FA 원태인과 4년 최대 195억에 계약했다.",
+  "총액만 보면 구자욱의 8년 308억에 못 미친다.",
+  "그런데 연평균은 원태인이 구자욱을 넘어섰다."
+ ],
+ "numbers": [
+  {
+   "value": "195억",
+   "label": "4년 최대 총액"
+  },
+  {
+   "value": "48.75억",
+   "label": "원태인 연평균"
+  },
+  {
+   "value": "38.5억",
+   "label": "구자욱 연평균"
+  }
+ ],
+ "details": [
+  {
+   "head": "계약 구조",
+   "body": "계약금 100억, 연봉 80억, 인센티브 15억으로 짜였다."
+  },
+  {
+   "head": "투수 기록 경신",
+   "body": "류현진의 8년 170억을 넘은 역대 투수 최고액이다."
+  },
+  {
+   "head": "구자욱 이적 변수",
+   "body": "구자욱이 3일 SSG와 308억에 계약하며 협상 판이 달라졌다."
+  }
+ ],
+ "points": [
+  "총액은 195억, 308억보다 적다",
+  "연평균은 48.75억 vs 38.5억",
+  "투수 FA 역대 최고액"
+ ],
+ "watch": [
+  {
+   "head": "2027 연봉 30억",
+   "body": "첫해 30억, 이후 20억·20억·10억으로 줄어드는 구조."
+  },
+  {
+   "head": "삼성 전력 재편",
+   "body": "구자욱·페덱 이탈 뒤 남은 전력 공백을 어떻게 메울지가 관건."
+  }
+ ],
+ "oneliner": "오래 묶인 308억, 짧고 굵은 195억",
+ "debate": {
+  "question": "연봉 협상, 길게 vs 짧게 고액?",
+  "a": "8년 308억",
+  "b": "4년 195억"
+ },
+ "image_queries": [
+  "baseball pitcher stadium crowd",
+  "korean baseball fans stadium"
+ ],
+ "caption": "원태인 195억 계약, 연평균 1위인 이유를 아시나요? 삼성은 6일 FA 원태인과 4년 최대 195억 원에 계약했다고 발표했습니다. 총액은 구자욱의 8년 308억보다 적지만, 연평균은 옵션 포함 약 48.75억 원으로 구자욱의 38.5억 원을 넘었습니다. 총액과 연평균 중 무엇을 기준으로 볼지는 팬들 사이에서도 갈립니다. 나중에 다시 보고 싶다면 저장하고, 친구와 같이 보려면 공유하세요.",
+ "hashtags": [
+  "#원태인",
+  "#프로야구FA",
+  "#구자욱",
+  "#삼성라이온즈"
+ ],
+ "sources": [
+  "SBS",
+  "뉴스1",
+  "파이낸셜뉴스"
+ ],
+ "topic_key": "원태인 FA 195억",
+ "source_title": "308억 택한 구자욱 vs 195억 잔류 원태인…엇갈린 '푸른피' 두 스타 - 한국경제",
+ "source_link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5majhNLV9KTG1mY2xjNm81NGtUN3pXNVVMWWp2T19CUUVfazVBbU1NUXRLcjc3NUZLa2llbDM4NXpMWm1jSXNjUEpFUERLYkNBMG8wdDZMYWtnZw?oc=5",
+ "stamp": "20261206_1150",
+ "issue_no": 146,
+ "review": [
+  {
+   "cover_ok": true,
+   "body_ok": false,
+   "text_ok": true,
+   "banned": false,
+   "issues": [
+    "2장 사진이 기사 주제(삼성 원태인 FA 계약, KBO)와 무관한 미국 MLB 구장 스톡 사진이며, Pepsi·Stanley·Xfinity 등 기사와 관계없는 상표가 크게 보입니다. 삼성 또는 KBO 관련 사진으로 교체해야 합니다."
+   ]
+  },
+  {
+   "cover_ok": true,
+   "body_ok": true,
+   "text_ok": true,
+   "banned": false,
+   "issues": []
+  }
+ ],
+ "images": [
+  "20261206_1150/01.jpg",
+  "20261206_1150/02.jpg",
+  "20261206_1150/03.jpg",
+  "20261206_1150/04.jpg",
+  "20261206_1150/05.jpg",
+  "20261206_1150/06.jpg"
+ ]
+}
