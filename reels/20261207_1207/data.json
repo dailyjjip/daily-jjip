@@ -1,0 +1,100 @@
+{
+ "category": "연예",
+ "kicker": "재산 얼마냐 질문",
+ "headline": "105억 중 73억은 대출",
+ "big_number": "105억",
+ "big_label": "전세보증금 반환 분쟁",
+ "what": [
+  "이승기가 6일 유튜브에서 재산 질문을 받았다.",
+  "답은 돈은 벌릴 때 벌리고 까먹을 때도 있다는 것.",
+  "배경에는 105억 전세보증금 미반환 분쟁이 있다."
+ ],
+ "numbers": [
+  {
+   "value": "105억",
+   "label": "전세보증금"
+  },
+  {
+   "value": "73억",
+   "label": "전세대출 마련분"
+  },
+  {
+   "value": "87.6억",
+   "label": "설정된 근저당권"
+  }
+ ],
+ "details": [
+  {
+   "head": "보증금 구성",
+   "body": "32억은 자기 돈, 73억은 전세대출로 마련했다고 알려졌다."
+  },
+  {
+   "head": "만료 후 상황",
+   "body": "지난 8월 6일 계약이 끝났지만 보증금은 돌아오지 않았다."
+  },
+  {
+   "head": "엇갈린 주장",
+   "body": "이승기 측은 사기 수법 주장, 차 회장 측은 대물변제 취지로 반박."
+  }
+ ],
+ "points": [
+  "105억 중 73억은 대출",
+  "계약 끝나도 돈은 미반환",
+  "재산 질문 뒤엔 전세 분쟁"
+ ],
+ "watch": [
+  {
+   "head": "차 회장 재판",
+   "body": "296억 사기 혐의 재판 중, 보석 청구에 이승기 불허 탄원."
+  },
+  {
+   "head": "형사 vs 민사",
+   "body": "사기인지 단순 채무불이행인지가 갈림길이다."
+  }
+ ],
+ "oneliner": "계약서보다 먼저 볼 건 근저당",
+ "debate": {
+  "question": "근저당 낀 집, 전세 들어갈까?",
+  "a": "근저당 많으면 패스",
+  "b": "보증보험이면 OK"
+ },
+ "image_queries": [
+  "luxury villa Seoul Hannam",
+  "courthouse gavel legal documents"
+ ],
+ "caption": "이승기 105억 전세금 분쟁이 '재산 얼마냐'는 시민 질문으로 다시 화제입니다. 6일 공개된 영상에서 그는 돈은 벌릴 때도, 까먹을 때도 있다고 답했습니다. 105억 중 32억은 본인 자금, 73억은 전세대출로 알려졌고 계약 만료 후에도 보증금은 돌아오지 않았다고 합니다. 양측 주장은 엇갈리며 차 회장은 296억 원대 사기 혐의로 재판을 받고 있습니다. 전세 계약 앞둔 친구에게 저장해서 공유해 보세요.",
+ "hashtags": [
+  "#이승기",
+  "#전세보증금",
+  "#전세사기예방",
+  "#연예뉴스"
+ ],
+ "sources": [
+  "한국경제TV",
+  "텐아시아",
+  "재경일보"
+ ],
+ "topic_key": "이승기 전세금 분쟁",
+ "source_title": "'105억 전세금 분쟁' 이승기, \"재산 얼마냐\" 질문에 진땀 - 머니투데이",
+ "source_link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1sdEVXRzhGbnpSRDdwb3BaQVFQTEdHREtZZHJPamUwby1nUjZha1ZVMUExVnM1Y1J1T0hycFZnd0NDLU4xTzVvajB5NUx4cFkyOVB2SERLLVhWMUIzcERHeTNQdE5IUTJIZlR0YzdyUGdmLTjSAXhBVV95cUxPcjF6UndVVnI4bzljRkFRcnNSN01oVUNqdjVOX0N6YTJJR1lVWlkxWkxEWlE5SXc1SEgzdV9LNmdYWkFsNVQ1dE1ZNHlEUWxrTmx2bkh3anVfRXNFcDJ5RkFrVEZjenlwWUdsOXBFVjZYTW4wQkV0S28?oc=5",
+ "stamp": "20261207_1207",
+ "issue_no": 148,
+ "review": [
+  {
+   "cover_ok": true,
+   "body_ok": false,
+   "text_ok": true,
+   "banned": false,
+   "issues": [
+    "2장 사진은 'INJURY' 문서와 검은 리본이 보이는 상해·사고 관련 법률 스톡 이미지라서, 전세보증금 반환 분쟁 기사와 맞지 않아 오해를 줄 수 있습니다. 전세·계약·보증금 분쟁과 연결되는 사진으로 교체해야 합니다."
+   ]
+  },
+  {
+   "cover_ok": true,
+   "body_ok": true,
+   "text_ok": true,
+   "banned": false,
+   "issues": []
+  }
+ ]
+}
