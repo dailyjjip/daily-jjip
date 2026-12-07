@@ -1,0 +1,99 @@
+{
+ "category": "연예",
+ "kicker": "비 오는 날의 예보관",
+ "headline": "천둥의 신이 예보했다",
+ "big_number": "16도",
+ "big_label": "서울·시드니 기온 차",
+ "what": [
+  "크리스 헴스워스가 KBS 뉴스9 일일 기상캐스터로 나섰다.",
+  "겨울비가 내린 7일, 천둥의 신이 직접 날씨를 전했다.",
+  "녹화분은 7일 밤 9시 KBS 1TV 뉴스9에 나온다."
+ ],
+ "numbers": [
+  {
+   "value": "12도",
+   "label": "서울 낮 최고기온"
+  },
+  {
+   "value": "28도",
+   "label": "시드니 낮 최고기온"
+  },
+  {
+   "value": "15년",
+   "label": "토르 연기 기간"
+  }
+ ],
+ "details": [
+  {
+   "head": "비구름 농담",
+   "body": "겨울에 장마 같은 비가 왔다며 비구름을 몰고 온 건지 농담했다."
+  },
+  {
+   "head": "경복궁 배경 예보",
+   "body": "비 내리는 경복궁 앞에서 서울 최고 12도를 전하고 우산을 당부했다."
+  },
+  {
+   "head": "고향 날씨 비교",
+   "body": "호주는 여름 시작, 시드니 28도로 서울보다 16도 높다고 소개했다."
+  }
+ ],
+ "points": [
+  "토르가 KBS 날씨를 맡았다",
+  "서울 12도, 시드니 28도",
+  "둠스데이는 16일 개봉"
+ ],
+ "watch": [
+  {
+   "head": "16일 세계 최초 개봉",
+   "body": "어벤져스: 둠스데이가 16일 한국에서 전 세계 최초로 개봉한다."
+  },
+  {
+   "head": "비하인드 영상",
+   "body": "녹화 준비부터 퇴장까지 담은 영상이 KBS 뉴스 유튜브에 공개된다."
+  }
+ ],
+ "oneliner": "홍보 투어의 가장 한국적인 코스는 일기예보였다",
+ "debate": {
+  "question": "영화 홍보, 뭐가 더 끌려?",
+  "a": "깜짝 방송 출연",
+  "b": "예고편·시사회"
+ },
+ "image_queries": [
+  "weather forecast news studio",
+  "rainy Gyeongbokgung palace Seoul"
+ ],
+ "caption": "토르 KBS 기상캐스터 소식, 오늘 가장 화제가 된 연예 뉴스입니다. 어벤져스: 둠스데이 홍보차 내한한 크리스 헴스워스가 KBS 뉴스9 날씨 코너에서 비 내리는 경복궁을 배경으로 서울 날씨를 전했습니다. 서울은 낮 최고 12도, 고향 시드니는 28도라며 16도 차이를 짚었고, 영화는 16일 한국에서 전 세계 최초로 개봉합니다. 퇴근길에 친구와 나눠 보고 저장해 두세요.",
+ "hashtags": [
+  "#크리스헴스워스",
+  "#토르",
+  "#어벤져스둠스데이",
+  "#KBS뉴스9"
+ ],
+ "sources": [
+  "아주경제",
+  "MK스포츠",
+  "헤럴드경제"
+ ],
+ "topic_key": "토르 기상캐스터",
+ "source_title": "어벤저스 ‘천둥의 신’ 토르, KBS 뉴스 기상캐스터 변신 - KBS 뉴스",
+ "source_link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9qMFBuV1kyVklIQV93U0U4UHpmSnlzcFhvUHNDMFRMYm5KWHk4dElBMkxXTE55MHUyeTJzR1d0WnZNZURnSUU5OENDVHMtcDBSMG4zbGFVYVhxazg?oc=5",
+ "stamp": "20261207_1318",
+ "issue_no": 148,
+ "review": [
+  {
+   "cover_ok": true,
+   "body_ok": true,
+   "text_ok": true,
+   "banned": false,
+   "issues": []
+  }
+ ],
+ "images": [
+  "20261207_1318/01.jpg",
+  "20261207_1318/02.jpg",
+  "20261207_1318/03.jpg",
+  "20261207_1318/04.jpg",
+  "20261207_1318/05.jpg",
+  "20261207_1318/06.jpg"
+ ]
+}

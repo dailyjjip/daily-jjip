@@ -9501,5 +9501,35 @@
 "out": 2133,
 "search": 0,
 "model": "claude-haiku-5-5"
+},
+{
+"at": "2026-12-07T13:18:38",
+"purpose": "carousel",
+"usd": 0.1426,
+"krw": 207,
+"in": 43415,
+"out": 3579,
+"search": 2,
+"model": "claude-sonnet-5-5"
+},
+{
+"at": "2026-12-07T13:18:45",
+"purpose": "photo_pick",
+"usd": 0.0005,
+"krw": 1,
+"in": 1734,
+"out": 614,
+"search": 0,
+"model": "claude-haiku-5-5"
+},
+{
+"at": "2026-12-07T13:18:51",
+"purpose": "review",
+"usd": 0.0012,
+"krw": 2,
+"in": 6043,
+"out": 1159,
+"search": 0,
+"model": "claude-haiku-5-5"
 }
 ]
