@@ -1,0 +1,108 @@
+{
+ "category": "스포츠",
+ "kicker": "BWF 사상 첫 기록",
+ "headline": "72경기에서 단 1패",
+ "big_number": "71승 1패",
+ "big_label": "올해 안세영 시즌 성적",
+ "what": [
+  "안세영이 BWF 올해의 여자단식 선수에 4년 연속 뽑혔다.",
+  "남녀 단식 통틀어 처음이다. 린단·리총웨이의 3연패를 넘었다.",
+  "시상식은 7일 항저우, 선수들이 뽑은 상까지 2관왕이다."
+ ],
+ "numbers": [
+  {
+   "value": "98.6%",
+   "label": "시즌 승률"
+  },
+  {
+   "value": "55연승",
+   "label": "유일한 패배 이후"
+  },
+  {
+   "value": "11회",
+   "label": "개인전 우승"
+  }
+ ],
+ "details": [
+  {
+   "head": "유일한 패배는 3월",
+   "body": "3월 전영오픈 결승서 왕즈이에 패배, 이후 55연승"
+  },
+  {
+   "head": "2시즌 연속 11승",
+   "body": "단식 시즌 11승은 모모타(2019)와 안세영뿐, 연속은 처음"
+  },
+  {
+   "head": "경쟁국도 인정",
+   "body": "중국 매체 후푸조차 이견 없는 선정이라고 평가했다."
+  }
+ ],
+ "points": [
+  "4연패, 남녀 통틀어 최초",
+  "72전 71승 1패, 승률 98.6%",
+  "이제 목표는 시즌 12승"
+ ],
+ "watch": [
+  {
+   "head": "월드투어 파이널스",
+   "body": "9~13일 항저우에서 열리며 안세영이 시즌 12승에 도전한다."
+  },
+  {
+   "head": "여자단식 60연승",
+   "body": "12승이면 한 시즌 최다 우승 단독 1위, 60연승도 걸렸다."
+  }
+ ],
+ "oneliner": "이기는 게 뉴스가 아닌 선수, 진 날이 뉴스",
+ "debate": {
+  "question": "독주하는 1강, 보는 재미는?",
+  "a": "독주가 더 재밌다",
+  "b": "접전이 더 재밌다"
+ },
+ "image_queries": [
+  "badminton player holding trophy",
+  "badminton women's singles final match"
+ ],
+ "caption": "안세영 올해의 선수 4연패, 숫자로 보면 더 놀랍습니다. 올 시즌 72경기에서 71승 1패, 승률 98.6%를 기록했고 BWF 올해의 선수상 4연속 수상은 남녀 통틀어 처음입니다. 유일한 패배는 3월 전영오픈 결승이었고, 그 뒤로 55연승을 이어 왔습니다. 이제 9일 시작하는 월드투어 파이널스에서 시즌 12승에 도전합니다. 나중에 다시 보고 싶다면 저장하고, 배드민턴 보는 친구에게 공유해 주세요.",
+ "hashtags": [
+  "#안세영",
+  "#배드민턴",
+  "#BWF",
+  "#올해의선수"
+ ],
+ "sources": [
+  "조이뉴스24",
+  "문화일보",
+  "스포티비뉴스"
+ ],
+ "topic_key": "안세영 올해의 선수 4연패",
+ "source_title": "안세영, 배드민턴 사상 첫 ‘올해의 선수’ 4연패 - 한겨레",
+ "source_link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9kS1d6VWNGMDZoU0xDWGk4VkQ1RDNmbEVfSDZtUFZlUmxwUnBOeFZLRUlSNXRxTXBITS1UT3VpMWR1RGViX2R1cUtaeUlqaDZEeENNb0N4aWhzb3JHWGNQaFhNWUpGREVYczFDeEtZaw?oc=5",
+ "stamp": "20261208_0811",
+ "issue_no": 149,
+ "review": [
+  {
+   "cover_ok": false,
+   "body_ok": true,
+   "text_ok": true,
+   "banned": false,
+   "issues": [
+    "표지 사진은 기사 주인공인 여자 선수 안세영이 아니라 남성 스톡 사진 속 일반 배드민턴 선수로, 특정 인물을 다룬 기사와 맞지 않아 엉뚱한 인물 사진으로 보일 수 있음"
+   ]
+  },
+  {
+   "cover_ok": true,
+   "body_ok": true,
+   "text_ok": true,
+   "banned": false,
+   "issues": []
+  }
+ ],
+ "images": [
+  "20261208_0811/01.jpg",
+  "20261208_0811/02.jpg",
+  "20261208_0811/03.jpg",
+  "20261208_0811/04.jpg",
+  "20261208_0811/05.jpg",
+  "20261208_0811/06.jpg"
+ ]
+}
