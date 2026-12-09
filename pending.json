@@ -1,0 +1,110 @@
+{
+  "category": "연예",
+  "kicker": "BTS 투어 빌보드 1위",
+  "headline": "세계 1위 투어, 꼴찌는 고향이었다",
+  "big_number": "7761억",
+  "big_label": "연간 투어 티켓 매출",
+  "what": [
+    "BTS가 빌보드 연말 투어 차트 1위에 올랐다.",
+    "한국 가수로는 처음이고, 연간 매출은 역대 최고다.",
+    "비욘세의 2023년 기록을 넘어섰다."
+  ],
+  "numbers": [
+    {
+      "value": "7761억",
+      "label": "연간 티켓 매출"
+    },
+    {
+      "value": "119억",
+      "label": "회당 평균 매출"
+    },
+    {
+      "value": "65회",
+      "label": "투어 누적 공연 수"
+    }
+  ],
+  "details": [
+    {
+      "head": "비욘세 기록 경신",
+      "body": "5억8630만 달러로 비욘세의 5억7050만 달러를 넘어섰다."
+    },
+    {
+      "head": "20개 도시 전부 흥행",
+      "body": "방문한 20개 도시 모두에서 1000만 달러 이상 벌었다."
+    },
+    {
+      "head": "매출 꼴찌는 한국",
+      "body": "가장 낮은 매출은 한국 공연이었다. 빌보드는 북미·유럽보다 낮은 티켓값을 이유로 풀이했다."
+    }
+  ],
+  "points": [
+    "BTS, 연간 투어 매출 역대 1위",
+    "20개 도시 전부 1000만 달러 돌파",
+    "매출 최하위는 고향 한국 공연"
+  ],
+  "watch": [
+    {
+      "head": "12월 12회 공연",
+      "body": "이달 12회, 내년 1분기 11회 공연이 남아 있다."
+    },
+    {
+      "head": "역대 5위권 진입",
+      "body": "빌보드는 역대 투어 매출 5위권 진입을 거의 확실시했다."
+    }
+  ],
+  "oneliner": "세계 1위의 숨은 조연, 한국 티켓값",
+  "debate": {
+    "question": "국내 공연은 더 싸야 할까?",
+    "a": "싸야 한다",
+    "b": "시세대로"
+  },
+  "image_queries": [
+    "BTS concert stadium crowd",
+    "stadium concert light sticks fans"
+  ],
+  "caption": "BTS 빌보드 투어 매출 1위 소식입니다. 월드투어 '아리랑'은 연말 톱 투어 차트에서 5억8630만 달러(약 7761억 원)를 기록해 역대 연간 최고액을 새로 썼습니다. 그런데 20개 도시 중 매출이 가장 낮았던 곳은 한국 공연이었습니다. 빌보드는 북미·유럽보다 낮은 티켓 가격을 이유로 풀이했습니다. 다만 테일러 스위프트의 에라스 투어 자료는 빌보드에 제출되지 않았습니다. 저장해 두고 친구와 공유해 보세요.",
+  "hashtags": [
+    "#BTS",
+    "#방탄소년단",
+    "#빌보드",
+    "#월드투어"
+  ],
+  "sources": [
+    "연합뉴스",
+    "국민일보",
+    "Korea Times"
+  ],
+  "topic_key": "BTS 투어 매출",
+  "source_title": "BTS, 연간 투어 매출 빌보드 사상 최대…누적 1조원 돌파(종합) - 연합뉴스",
+  "source_link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE90SXpvLTNIcWNBRlM2SmtXMVlIUzFCUUt4M3pZU0w1N1JPNkxyblpMdU5Mb1piMVExVVFPSWpDOG9YeWN2dG5MeTBpUWdjS3FrNlpjalFkZHFjYmvSAWBBVV95cUxQdkx2TERQTVNBMXJpR2VVMEJaYzRQY08xZXNkTXAxSUJ3eFhxdE56WEplbmE0QVJTRklFWU0xNnF6STVqVlllX0V2X0hSaVFXRXJrOGRGaUo4UlExSzJmUlo?oc=5",
+  "stamp": "20261209_0740",
+  "issue_no": 151,
+  "review": [
+    {
+      "cover_ok": true,
+      "body_ok": true,
+      "text_ok": false,
+      "banned": false,
+      "issues": [
+        "표지 제목 '가장 싼 공연은 고향이었다'는 가격이 가장 싸다는 뜻으로 읽히지만, 본문은 '매출이 가장 낮았다'와 '북미·유럽보다 티켓값이 낮았다'만 말해 제목과 본문이 어긋난다.",
+        "세부 내용의 숫자가 서로 맞지 않는다: 회당 평균 162억 × 65회 ≈ 1조530억인데 누적 매출은 1조249억으로 표기되어 있다.",
+        "표지·본문 사진은 콘서트 무대와 관객으로 기사 주제와 맞으며, 문장이 잘리거나 글자가 겹치는 문제는 보이지 않는다."
+      ]
+    },
+    {
+      "cover_ok": true,
+      "body_ok": true,
+      "text_ok": true,
+      "banned": false,
+      "issues": []
+    }
+  ],
+  "images": [
+    "20261209_0740/01.jpg",
+    "20261209_0740/02.jpg",
+    "20261209_0740/03.jpg",
+    "20261209_0740/04.jpg",
+    "20261209_0740/05.jpg",
+    "20261209_0740/06.jpg"
+  ]
+}
