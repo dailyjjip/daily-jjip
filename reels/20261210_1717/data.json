@@ -1,0 +1,91 @@
+{
+ "category": "경제",
+ "kicker": "308억 vs 스벅 노조",
+ "headline": "같은 그룹, 다른 지갑",
+ "big_number": "308억",
+ "big_label": "구자욱 8년 FA 총액",
+ "what": [
+  "SSG가 구자욱과 8년 308억 FA 계약을 맺었다.",
+  "KBO 역대 최고액이다. 총액·연평균 모두 1위.",
+  "스타벅스 노조는 8일 '박탈감과 분노'를 성명으로 냈다."
+ ],
+ "numbers": [
+  {
+   "value": "401억",
+   "label": "SSG FA 총투자"
+  },
+  {
+   "value": "116명분",
+   "label": "연평균 38.5억 환산"
+  },
+  {
+   "value": "716억",
+   "label": "이마트로 간 배당"
+  }
+ ],
+ "details": [
+  {
+   "head": "연평균 38억5천만원",
+   "body": "내년 최저연봉 3300만원 기준, 최저연봉 선수 116명분과 맞먹는다."
+  },
+  {
+   "head": "별개 법인의 벽",
+   "body": "SSG와 스타벅스 운영사는 같은 그룹이나 별도 법인이다."
+  },
+  {
+   "head": "스벅의 현재 실적",
+   "body": "불매운동 여파로 국내 진출 후 첫 2분기 연속 영업손실."
+  }
+ ],
+ "points": [
+  "308억은 KBO 역대 최고액",
+  "노조는 선수 아닌 격차를 문제 삼았다",
+  "배당 1062억 중 716억 이마트로"
+ ],
+ "watch": [
+  {
+   "head": "16일 8차 교섭",
+   "body": "노사 임단협 8차 교섭 16일. 노조는 수위 높인 투쟁 예고."
+  },
+  {
+   "head": "신세계 측 입장",
+   "body": "그룹과 스타벅스코리아는 아직 별도 입장을 내지 않았다."
+  }
+ ],
+ "oneliner": "법인은 둘, 비교는 하나로 읽혔다",
+ "debate": {
+  "question": "별개 법인, 처우도 따로 봐야?",
+  "a": "그룹이면 함께",
+  "b": "법인별로 따로"
+ },
+ "image_queries": [
+  "baseball stadium crowd Korea",
+  "Starbucks barista cafe counter"
+ ],
+ "caption": "구자욱 308억 스타벅스 노조 박탈감 논란, 왜 야구 계약이 카페 노사 갈등으로 번졌을까요? SSG랜더스는 구자욱과 8년 308억 원에 FA 계약을 맺었고, 이번 FA 시장에서 쓴 돈은 총 401억 원입니다. 스타벅스 노조는 같은 신세계그룹 안에서 처우 개선 요구는 외면받는다며 성명을 냈고, 노사는 16일 8차 교섭을 앞두고 있습니다. 법인은 별개지만 그룹이라는 이름 아래 비교는 피할 수 없다는 시선과, 별개 경영 판단이라는 시선이 맞섭니다. 저장해 두고 16일 교섭 결과와 함께 다시 확인해 보세요.",
+ "hashtags": [
+  "#구자욱",
+  "#스타벅스노조",
+  "#SSG랜더스",
+  "#FA계약"
+ ],
+ "sources": [
+  "헤럴드경제",
+  "세계일보",
+  "미디어오늘"
+ ],
+ "topic_key": "구자욱 스타벅스 노조",
+ "source_title": "‘구자욱 308억원’에 스타벅스 노조가 뿔난 이유…“참담한 박탈감” - 문화일보",
+ "source_link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5qNVE2YWVXc1FyTTVxN3pOZDR1b2g1UVNpZ0NBbkhNWWc1UDB4TkdiUVFPazFfTTdGYU1NT01OblpldFhQcm0tX3JIcmYyTGZw?oc=5",
+ "stamp": "20261210_1717",
+ "issue_no": 154,
+ "review": [
+  {
+   "cover_ok": true,
+   "body_ok": true,
+   "text_ok": true,
+   "banned": false,
+   "issues": []
+  }
+ ]
+}
