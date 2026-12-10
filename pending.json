@@ -1,0 +1,99 @@
+{
+  "category": "연예",
+  "kicker": "개봉 6일 전, 예매 1위",
+  "headline": "IMAX 없이 84만 찍었다",
+  "big_number": "84만",
+  "big_label": "개봉 6일 전 사전 예매량",
+  "what": [
+    "어벤져스: 둠스데이 예매량이 84만 장을 넘었다.",
+    "개봉일은 16일, 한국이 전 세계에서 가장 먼저 연다.",
+    "국내 아이맥스관은 못 잡았는데도 예매율 65.7%로 1위다."
+  ],
+  "numbers": [
+    {
+      "value": "84만",
+      "label": "사전 예매량(10일)"
+    },
+    {
+      "value": "32만",
+      "label": "예매 24시간 만에"
+    },
+    {
+      "value": "93만",
+      "label": "올해 최고 기록"
+    }
+  ],
+  "details": [
+    {
+      "head": "일주일 만의 속도",
+      "body": "24시간 32만, 4일째 50만, 6일째 70만, 일주일 만에 80만."
+    },
+    {
+      "head": "아이맥스 없는 승부",
+      "body": "IMAX는 듄3 몫. 디즈니는 '인피니티 비전' 인증관을 내세웠다."
+    },
+    {
+      "head": "듄3와의 격차",
+      "body": "같은 날 개봉하는 듄: 파트3는 29만 장, 예매율 22.5%."
+    }
+  ],
+  "points": [
+    "개봉 6일 전 84만 장 돌파",
+    "IMAX 없이 예매율 65.7% 1위",
+    "올해 최고 93만이 다음 관문"
+  ],
+  "watch": [
+    {
+      "head": "93만 장 돌파?",
+      "body": "올해 최고 기록, 스파이더맨 93만 장을 넘을지."
+    },
+    {
+      "head": "개봉 후 북미 성적",
+      "body": "개봉 첫 주말, 북미 오프닝 최대 4억 달러 전망."
+    }
+  ],
+  "oneliner": "예매는 팬심, 진짜 시험은 개봉 첫 주말.",
+  "debate": {
+    "question": "개봉 첫 주에 본다 vs 나중에 본다?",
+    "a": "첫 주에 달린다",
+    "b": "한 템포 늦춘다"
+  },
+  "image_queries": [
+    "movie theater screen audience",
+    "cinema ticket booth lobby"
+  ],
+  "caption": "어벤져스 둠스데이 예매량이 개봉 6일 전 84만 장을 넘었습니다. 국내 아이맥스관 없이 세운 기록이라 더 눈에 띕니다. 올해 최고 사전 예매량인 스파이더맨의 93만 장을 넘을지가 관전 포인트예요. 16일 개봉 전에 저장해 두고, 함께 볼 친구에게 공유해 보세요.",
+  "hashtags": [
+    "#어벤져스둠스데이",
+    "#어벤져스",
+    "#예매율",
+    "#마블"
+  ],
+  "sources": [
+    "스포츠월드",
+    "스포티비뉴스",
+    "시사위크"
+  ],
+  "topic_key": "어벤져스 둠스데이 예매",
+  "source_title": "개봉 전에 100만 찍겠네…'어벤져스: 둠스데이', 예매량 84만 돌파 - news.sbs.co.kr",
+  "source_link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNVFZCMC1LSDR4a1NmM3ZoTzBmdTJnOFJCTjBPamRCZlFmZGdhaWlkZy1Jak1iQ00wMmdpY0JuTUFrRXVEY01WQnRoYWFLY2JpQWIwdWtHcUFiTVFpVG1rM21OWjd5MUVtYjFVYVZIN29IaGJjR09rN2ZuWnhOeUxCRVZ5dlJBUQ?oc=5",
+  "stamp": "20261210_1116",
+  "issue_no": 153,
+  "review": [
+    {
+      "cover_ok": true,
+      "body_ok": true,
+      "text_ok": true,
+      "banned": false,
+      "issues": []
+    }
+  ],
+  "images": [
+    "20261210_1116/01.jpg",
+    "20261210_1116/02.jpg",
+    "20261210_1116/03.jpg",
+    "20261210_1116/04.jpg",
+    "20261210_1116/05.jpg",
+    "20261210_1116/06.jpg"
+  ]
+}
