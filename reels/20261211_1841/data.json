@@ -1,0 +1,91 @@
+{
+ "category": "사회",
+ "kicker": "금요일 밤 10시 그 후",
+ "headline": "대표는 사과, 회장은 침묵",
+ "big_number": "46건",
+ "big_label": "노조가 공개한 갑질 제보",
+ "what": [
+  "DL이앤씨 노조가 11일 갑질 제보 46건을 공개했다.",
+  "발단은 지난달 27일 밤 10시, 직원 400여 명 호출이다.",
+  "대표는 사과했지만 이해욱 회장의 입장은 없다."
+ ],
+ "numbers": [
+  {
+   "value": "46건",
+   "label": "노조 접수 제보"
+  },
+  {
+   "value": "400명",
+   "label": "심야 소집 직원 수"
+  },
+  {
+   "value": "128명",
+   "label": "현장 보낸 SP 직원"
+  }
+ ],
+ "details": [
+  {
+   "head": "지하 4층 책상",
+   "body": "임원이 지하 4층 주차장에 책상 놓고 수일 근무했다는 제보"
+  },
+  {
+   "head": "바디캠 10분 징계",
+   "body": "화장실 가려 녹화를 10분 멈춘 걸 문제 삼아 징계했다는 주장"
+  },
+  {
+   "head": "1년간 반성문",
+   "body": "부장·팀장·임원에게 약 1년간 반성문을 요구했다는 제보"
+  }
+ ],
+ "points": [
+  "제보 46건은 아직 미검증 주장",
+  "대표는 사과, 회장 입장은 없음",
+  "노동부 감독·경찰 수사 병행"
+ ],
+ "watch": [
+  {
+   "head": "진상조사위 구성",
+   "body": "노조가 요구한 조사위를 회사가 받아들일지가 변수"
+  },
+  {
+   "head": "회장 직접 사과",
+   "body": "노동부 근로감독과 강서경찰서 수사 결과에 주목"
+  }
+ ],
+ "oneliner": "사과 한마디보다 구조가 문제라는 주장",
+ "debate": {
+  "question": "금요일 밤 10시 상사 호출, 간다?",
+  "a": "일단 출근한다",
+  "b": "내일 보자고 한다"
+ },
+ "image_queries": [
+  "office building at night Seoul",
+  "labor union press conference Korea"
+ ],
+ "caption": "DL이앤씨 갑질 제보 46건이 공개됐습니다. 노조는 11일 기자회견에서 회장 보고 자리의 폭언과 즉석 보직해임, 바디캠 징계 등을 주장했고, 제보는 아직 사실관계가 확인되지 않았습니다. 대표이사는 공식 사과문을 냈지만 이해욱 회장은 아직 입장을 내지 않았고, 노동부 근로감독과 경찰 수사가 진행 중입니다. 금요일 밤 10시에 상사가 호출한다면 어떻게 하시겠어요? 저장해두고 친구와 공유해 보세요.",
+ "hashtags": [
+  "#DL이앤씨",
+  "#갑질논란",
+  "#직장인",
+  "#심야소집"
+ ],
+ "sources": [
+  "뉴스토마토",
+  "세계일보",
+  "뉴데일리"
+ ],
+ "topic_key": "DL이앤씨 갑질 제보",
+ "source_title": "‘이해욱 갑질’ 제보 46건…“지하주차장 책상 놓고 근무” “개XX야” - 한겨레",
+ "source_link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9FLVVHb1M0c1g2WW5uVFVSTTYzYlo1WW41eEVvSnBaTlNVQ2FwajJrN3JtZUFtMlFwNWZueGdZdmZtQlhvVTg1TF9TaDZPcEQwZXdlM3RfbE1BOGlIRGNLMTI2WXI?oc=5",
+ "stamp": "20261211_1841",
+ "issue_no": 156,
+ "review": [
+  {
+   "cover_ok": true,
+   "body_ok": true,
+   "text_ok": true,
+   "banned": false,
+   "issues": []
+  }
+ ]
+}
