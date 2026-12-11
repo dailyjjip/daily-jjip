@@ -1,0 +1,99 @@
+{
+ "category": "경제",
+ "kicker": "코스피 검은 금요일",
+ "headline": "2.7조 팔 때 개인은 샀다",
+ "big_number": "-5.36%",
+ "big_label": "코스피 하루 낙폭",
+ "what": [
+  "코스피가 11일 5.36% 급락한 5064.32에 마감했다.",
+  "개장 7분 만에 매도 사이드카가 발동됐다.",
+  "발단은 영국 엔스케일의 데이터센터 공사 중단."
+ ],
+ "numbers": [
+  {
+   "value": "-8.12%",
+   "label": "SK하이닉스 낙폭"
+  },
+  {
+   "value": "2.69조",
+   "label": "외국인 순매도"
+  },
+  {
+   "value": "2.35조",
+   "label": "개인 순매수"
+  }
+ ],
+ "details": [
+  {
+   "head": "AI 돈줄 경색",
+   "body": "엔스케일이 자금난으로 미국 앤트로픽 데이터센터 공사를 멈췄다."
+  },
+  {
+   "head": "머스크의 한마디",
+   "body": "부채 위기가 오고 있느냐는 질문에 머스크는 '이미 왔다'고 답했다."
+  },
+  {
+   "head": "긴축 공포 겹쳤다",
+   "body": "연준 인상 직후 미국 CPI 3.7%, 다우는 3.13% 내렸다."
+  }
+ ],
+ "points": [
+  "코스피 5.36% 급락, 5064 마감",
+  "AI 자금난과 긴축 공포가 동시에",
+  "외국인 팔고 개인이 받았다"
+ ],
+ "watch": [
+  {
+   "head": "엔스케일 자금",
+   "body": "내년 2월까지 건설·GPU 구매 자금을 마련해야 한다."
+  },
+  {
+   "head": "다음 주 변수",
+   "body": "주요 기업 실적과 일본은행 통화정책 결정이 고비다."
+  }
+ ],
+ "oneliner": "AI 논쟁의 본론은 기술이 아닌 빚",
+ "debate": {
+  "question": "폭락장에 저가 매수 하시나요?",
+  "a": "저가 매수",
+  "b": "관망하며 대기"
+ },
+ "image_queries": [
+  "stock market crash red screen",
+  "data center server racks"
+ ],
+ "caption": "코스피 급락 이유가 궁금하다면 이 숫자부터 보세요. 11일 코스피는 5.36% 내린 5064.32로 마감했고, 외국인이 2조6918억 원을 팔 때 개인은 2조3549억 원을 샀습니다. 발단은 영국 AI 클라우드 기업 엔스케일의 데이터센터 공사 중단과 미국 추가 긴축 우려였습니다. 다음 주 기업 실적과 일본은행 결정이 변수입니다. 나중에 다시 보도록 저장하고, 투자하는 친구에게 공유해 주세요.",
+ "hashtags": [
+  "#코스피급락",
+  "#사이드카",
+  "#SK하이닉스",
+  "#AI버블"
+ ],
+ "sources": [
+  "머니투데이",
+  "전자신문",
+  "연합뉴스"
+ ],
+ "topic_key": "코스피 5% 급락",
+ "source_title": "코스피 5% 급락 5천 선 턱걸이…미 긴축·AI 투자 불안 - KBS 뉴스",
+ "source_link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBKbjkyT25EWENIMFJFRjY1cnJWU3NtRmNnMkl5NnF0LVFTbTNOTGhfUEdmMmxteHlCWG5PM1QtVS1ESll5ZzMwSTVXWmJ2UEMwRGFkVDR2WWRySHc?oc=5",
+ "stamp": "20261211_1928",
+ "issue_no": 156,
+ "review": [
+  {
+   "cover_ok": true,
+   "body_ok": true,
+   "text_ok": true,
+   "banned": false,
+   "issues": []
+  }
+ ],
+ "images": [
+  "20261211_1928/01.jpg",
+  "20261211_1928/02.jpg",
+  "20261211_1928/03.jpg",
+  "20261211_1928/04.jpg",
+  "20261211_1928/05.jpg",
+  "20261211_1928/06.jpg"
+ ]
+}
