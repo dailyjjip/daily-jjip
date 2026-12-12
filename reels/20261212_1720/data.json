@@ -1,0 +1,110 @@
+{
+ "category": "사회",
+ "kicker": "복지 vs 요구, 댓글 전쟁",
+ "headline": "결혼식 날 문 닫아달라는 직원, 이유가 '복지'라니?",
+ "big_number": "복지?",
+ "big_label": "셰프가 전한 요청 이유",
+ "what": [
+  "정지선 셰프가 유튜브 '사얼빡'에서 직원 일화를 공개했다.",
+  "내년 결혼할 직원이 식 시간대에 매장을 닫아달라 했다는 것.",
+  "셰프가 전한 이유는 '그냥 복지라고 생각했다'는 답이었다."
+ ],
+ "numbers": [
+  {
+   "value": "전 직원",
+   "label": "참석 요청 대상"
+  },
+  {
+   "value": "3개월",
+   "label": "인센티브 지급 주기"
+  },
+  {
+   "value": "복지",
+   "label": "셰프가 전한 이유"
+  }
+ ],
+ "details": [
+  {
+   "head": "셰프의 계산법",
+   "body": "매출을 아는 직원이라면 비용 부담 제안이 먼저라는 취지다."
+  },
+  {
+   "head": "사장의 복지 이력",
+   "body": "8월 방송서 장기근속 직원에게 차·명품 가방 선물을 언급했다."
+  },
+  {
+   "head": "갈린 온라인 반응",
+   "body": "대표 입장 공감이 많았지만, 동료와 함께하고픈 마음도 이해된다는 의견."
+  }
+ ],
+ "points": [
+  "전 직원 참석 요청이 발단",
+  "셰프 전언: 직원은 '복지'라 생각했다고",
+  "온라인은 대표 공감이 우세"
+ ],
+ "watch": [
+  {
+   "head": "직원 측 입장",
+   "body": "이번 내용은 정지선의 진술 위주다. 당사자 설명은 없다."
+  },
+  {
+   "head": "실제 영업 여부",
+   "body": "결혼식 당일 휴업 여부와 조율 방식은 알려지지 않았다."
+  }
+ ],
+ "oneliner": "복지와 요구 사이, 가격표가 빠졌다",
+ "debate": {
+  "question": "직원 결혼식, 가게 문 닫아도 될까?",
+  "a": "닫을 수 있다",
+  "b": "영업은 계속"
+ },
+ "image_queries": [
+  "restaurant closed sign door",
+  "wedding hall guests celebrating"
+ ],
+ "caption": "정지선 셰프 직원 결혼식 날 문 닫아달라는 요청을 둘러싼 논란이 댓글창을 달구고 있어요. 내년 결혼하는 직원이 식 시간대에 매장 문을 닫아달라고 했고, 셰프가 전한 이유는 '그냥 복지라고 생각했다'였다고 해요. 온라인에서는 대표 입장에 공감하는 의견이 많았지만, 동료와 함께하고 싶은 마음은 이해된다는 목소리도 있었어요. 복지와 요구의 경계, 여러분은 어디에 선을 긋나요? 저장해두고 친구와 의견을 나눠보세요.",
+ "hashtags": [
+  "#정지선",
+  "#결혼식휴업",
+  "#직장복지",
+  "#세대갈등"
+ ],
+ "sources": [
+  "헤럴드경제",
+  "일간스포츠",
+  "텐아시아"
+ ],
+ "topic_key": "정지선 결혼식 휴업",
+ "source_title": "결혼식 날 매장 문 닫아달라는 MZ 직원…\"복지라고 생각\" 정지선 황당 - 머니투데이",
+ "source_link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1IT1RYSnpxRmpSRDFyOGtMQVktOGVKY2VITkxZY1VzN2dlQnh2WElPdXUwSUxqSWVhTWpfYkpiS2ROdk5YeTVEeThkb0YtQmdmaXRTd2tNeDJiMm45dDBOZTNrSmxGWTFzWFRSMkllT0hzNlHSAXhBVV95cUxQRkZ0bDBqSzlMLThLaTBhbVRBNnV5a1M5b3ZrUHZDTFN6OUJadjlMemtwZXBjdFN1WDRrMEpNSDNRMjFrWW8tZ0dHS1NRMGJERU40Z0JHTWZ5OFRSTVBhZnNkTDFZMHozRE9Dak51anNqamZFbkoweFQ?oc=5",
+ "stamp": "20261212_1720",
+ "issue_no": 158,
+ "review": [
+  {
+   "cover_ok": true,
+   "body_ok": true,
+   "text_ok": false,
+   "banned": false,
+   "issues": [
+    "표지 라벨 '직원이 밝힌 요청 이유'가 본문 4번 장 '직원 측 입장: 당사자 설명은 없다'와 모순됩니다. 이유는 셰프가 전한 내용입니다.",
+    "'직원은 복지라 생각했다고'(4번 장)를 사실처럼 단정했습니다. 2번 장은 '~한다고 한다'로 전언임을 밝혔는데, 정리 장에서는 이 전언 표시가 빠졌습니다."
+   ]
+  },
+  {
+   "cover_ok": true,
+   "body_ok": true,
+   "text_ok": false,
+   "banned": false,
+   "issues": [
+    "캡션의 '매장 휴업 논란'은 실제 휴업이 있었던 것처럼 읽힐 수 있는데, 3번 슬라이드는 결혼식 당일 휴업 여부가 알려지지 않았다고 명시하고 있어 서로 모순됨. '문 닫아달라는 요청을 둘러싼 논란'으로 고쳐야 함."
+   ]
+  },
+  {
+   "cover_ok": true,
+   "body_ok": true,
+   "text_ok": true,
+   "banned": false,
+   "issues": []
+  }
+ ]
+}
