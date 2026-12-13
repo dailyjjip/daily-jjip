@@ -1,0 +1,91 @@
+{
+ "category": "연예",
+ "kicker": "800억 대작의 역풍",
+ "headline": "청불인데 아역은 흡연",
+ "big_number": "800억",
+ "big_label": "넷플릭스 시리즈 제작비",
+ "what": [
+  "넷플릭스 '천천히 강렬하게' 파트1이 11일 공개됐다.",
+  "초반 아역의 흡연·욕설 장면이 수위 논란에 올랐다.",
+  "논란 속에서도 공개 하루 만에 국내 1위를 찍었다."
+ ],
+ "numbers": [
+  {
+   "value": "800억",
+   "label": "제작비 규모"
+  },
+  {
+   "value": "1위",
+   "label": "공개 하루 만에"
+  },
+  {
+   "value": "청불",
+   "label": "파트1 전편 등급"
+  }
+ ],
+ "details": [
+  {
+   "head": "논란의 장면",
+   "body": "2회에서 아역이 성냥으로 담배를 피우고, 거친 욕설도 나온다."
+  },
+  {
+   "head": "모순 지적",
+   "body": "청소년은 못 보는데 어린 배우는 연기했다는 지적이 나온다."
+  },
+  {
+   "head": "제작진 입장",
+   "body": "청불은 선정성 아닌 1960~80년대 세태 묘사 때문이라고 밝혔다."
+  }
+ ],
+ "points": [
+  "시대상 재현 vs 아역 보호",
+  "800억 대작, 1위와 논란 동시",
+  "보호 조치는 공식 확인 없음"
+ ],
+ "watch": [
+  {
+   "head": "파트2·3 공개",
+   "body": "18일 파트2, 25일 파트3 공개로 논쟁이 이어질 수 있다."
+  },
+  {
+   "head": "아역 보호 설명",
+   "body": "촬영 중 보호 조치에 대한 제작진의 공식 설명이 나올지 관건."
+  }
+ ],
+ "oneliner": "시대는 연출, 아역의 촬영장은 현실",
+ "debate": {
+  "question": "시대극 아역에 흡연·욕설, 허용?",
+  "a": "시대상 재현",
+  "b": "아역 보호 우선"
+ },
+ "image_queries": [
+  "television drama filming set",
+  "person watching netflix series"
+ ],
+ "caption": "천천히 강렬하게 아역 논란, 왜 이렇게 갈릴까요? 11일 공개된 이 시리즈는 800억 대작이자 전 회차 청불인데, 초반 아역의 흡연·욕설 장면이 도마에 올랐습니다. 시대상을 그대로 담았다는 시각과 시대극이어도 아역 보호는 별개라는 시각이 맞서는 중이고, 아역 촬영 보호 조치에 대한 공식 설명은 아직 확인되지 않았습니다. 파트2는 18일, 파트3는 25일 공개됩니다. 여러분의 선은 어디인지, 저장해두고 댓글로 남겨주세요.",
+ "hashtags": [
+  "#천천히강렬하게",
+  "#송혜교",
+  "#넷플릭스",
+  "#아역논란"
+ ],
+ "sources": [
+  "뉴스1",
+  "파이낸셜뉴스",
+  "이데일리"
+ ],
+ "topic_key": "천천히 강렬하게 아역 논란",
+ "source_title": "성냥으로 담배 피우고 성적 비속어까지…800억 대작 '천천히 강렬하게' 아역 수위 논란 - 파이낸셜뉴스",
+ "source_link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE91cFlFRDNwaXlRM1dFSDVGUGtWYlB6YTBqSzBkTl9QamstWEtEMnZ2c2pYeDBGM2NraEdqQ2dBOWVZel9rOEVtZlAzekVPckpkWXZTNjBLYmRtUQ?oc=5",
+ "stamp": "20261213_1640",
+ "issue_no": 160,
+ "review": [
+  {
+   "cover_ok": true,
+   "body_ok": true,
+   "text_ok": true,
+   "banned": false,
+   "issues": []
+  }
+ ]
+}
