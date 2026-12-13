@@ -1,0 +1,117 @@
+{
+ "category": "스포츠",
+ "kicker": "안세영 왕중왕전",
+ "headline": "2패, 둘 다 왕즈이",
+ "big_number": "57연승",
+ "big_label": "끊은 선수가 우승까지",
+ "what": [
+  "안세영이 11일 조별리그에서 왕즈이에게 0-2로 졌다.",
+  "2승 1패인데도 게임 득실에 밀려 조 3위, 4강행이 무산됐다.",
+  "왕즈이는 13일 결승에서 천위페이를 꺾고 우승했다."
+ ],
+ "numbers": [
+  {
+   "value": "57연승",
+   "label": "안세영 연승 마감"
+  },
+  {
+   "value": "21-7",
+   "label": "결승 2게임 스코어"
+  },
+  {
+   "value": "1·2·4위",
+   "label": "왕즈이가 꺾은 순위"
+  }
+ ],
+ "details": [
+  {
+   "head": "게임 득실의 함정",
+   "body": "세 명이 2승 1패로 동률, 게임 득실에서 안세영이 최하위였다."
+  },
+  {
+   "head": "3월에도 왕즈이",
+   "body": "전영오픈 결승 패배 뒤 57연승을 달렸고, 같은 상대에 멈췄다."
+  },
+  {
+   "head": "우승까지 쓴 왕즈이",
+   "body": "준결승 야마구치 2-0, 결승 천위페이 2-0(21-19, 21-7)."
+  }
+ ],
+ "points": [
+  "57연승, 조별리그에서 멈춤",
+  "올해 2패는 모두 왕즈이 상대",
+  "왕즈이는 1·2·4위 꺾고 우승"
+ ],
+ "watch": [
+  {
+   "head": "안세영의 반등",
+   "body": "더 성장해 돌아오겠다고 밝혀 재대결에 관심이 쏠린다."
+  },
+  {
+   "head": "수산티 59연승",
+   "body": "여자 단식 최다 연승 기록은 59연승으로 유지됐다."
+  }
+ ],
+ "oneliner": "연승은 끊겨도 천적 서사는 이어진다",
+ "debate": {
+  "question": "스포츠는 독주 vs 이변, 뭐가 더 재밌나?",
+  "a": "독주가 짜릿",
+  "b": "이변이 짜릿"
+ },
+ "image_queries": [
+  "badminton women's singles match",
+  "badminton player smash shuttlecock"
+ ],
+ "caption": "안세영 왕즈이 월드투어 파이널스 결과, 한 장면으로 정리했다. 안세영은 조별리그에서 왕즈이에게 0-2로 져 57연승이 멈췄고, 2승 1패에도 게임 득실에 밀려 4강에 오르지 못했다. 이 대회 우승은 안세영을 꺾은 왕즈이가 가져갔고, 올해 안세영의 2패는 모두 왕즈이 상대였다. 라이벌 구도가 더 궁금하다면 저장하고 친구에게 공유해 보자.",
+ "hashtags": [
+  "#안세영",
+  "#왕즈이",
+  "#월드투어파이널스",
+  "#배드민턴"
+ ],
+ "sources": [
+  "뉴스1",
+  "스타뉴스",
+  "스포티비뉴스"
+ ],
+ "topic_key": "안세영 왕즈이 월드투어파이널스",
+ "source_title": "'역대급 대이변' 안세영 58연승 저지→기어이 왕중왕전 우승, 中 왕즈이 해냈다... 세계 1·2·4위 '완벽 격파' - 머니투데이",
+ "source_link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9JbVpYQ0l4TGhSSDJQX2FDb0NnOUM5Slg1bTFjVVFmZjBtSE9nYkJ4VWRiQTdyUHJ1SnB5UExBbjVoR1VxX2xyLUQzWUdUV2RwUDV2SDROcXREcHN3eURHdThWVHI3SXlITlHSAW9BVV95cUxOcS1XeGFDSUVpaS1tYUo1UEFxcndZNnFZTlVPVFJpWFQ3ZzM2cUs2bmNLSk1PMjlwaDNYZTg3T0lMUzlLZzNfc2hkbmdjQWN2Vk9aNUZ1U043d0pudEJ0TjQzenp1YVNrOUpYUlN1eEE?oc=5",
+ "stamp": "20261213_1000",
+ "issue_no": 159,
+ "review": [
+  {
+   "cover_ok": false,
+   "body_ok": true,
+   "text_ok": true,
+   "banned": false,
+   "issues": [
+    "표지 사진은 배드민턴 선수 사진이지만 안세영(여자 단식)과 무관한 남성 스톡 사진이라, 기사 대상 인물로 오해될 수 있다. 사진 설명을 '이미지 예시'로 명시하거나 안세영 관련 사진으로 교체해야 한다."
+   ]
+  },
+  {
+   "cover_ok": false,
+   "body_ok": true,
+   "text_ok": true,
+   "banned": false,
+   "issues": [
+    "표지 사진은 안세영이 아닌 신원 불명의 남성 배드민턴 선수를 찍은 일반 스톡 이미지(Pixabay)라서, 기사 주인공을 보여주는 사진으로 오해될 수 있음"
+   ]
+  },
+  {
+   "cover_ok": true,
+   "body_ok": true,
+   "text_ok": true,
+   "banned": false,
+   "issues": []
+  }
+ ],
+ "images": [
+  "20261213_1000/01.jpg",
+  "20261213_1000/02.jpg",
+  "20261213_1000/03.jpg",
+  "20261213_1000/04.jpg",
+  "20261213_1000/05.jpg",
+  "20261213_1000/06.jpg"
+ ]
+}

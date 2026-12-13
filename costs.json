@@ -10381,5 +10381,65 @@
 "out": 1281,
 "search": 0,
 "model": "claude-haiku-5-5"
+},
+{
+"at": "2026-12-13T10:00:08",
+"purpose": "carousel",
+"usd": 0.1449,
+"krw": 210,
+"in": 42906,
+"out": 3909,
+"search": 2,
+"model": "claude-sonnet-5-5"
+},
+{
+"at": "2026-12-13T10:00:17",
+"purpose": "photo_pick",
+"usd": 0.0005,
+"krw": 1,
+"in": 1769,
+"out": 599,
+"search": 0,
+"model": "claude-haiku-5-5"
+},
+{
+"at": "2026-12-13T10:00:28",
+"purpose": "review",
+"usd": 0.0016,
+"krw": 2,
+"in": 6034,
+"out": 2047,
+"search": 0,
+"model": "claude-haiku-5-5"
+},
+{
+"at": "2026-12-13T10:00:34",
+"purpose": "photo_pick",
+"usd": 0.0005,
+"krw": 1,
+"in": 1133,
+"out": 782,
+"search": 0,
+"model": "claude-haiku-5-5"
+},
+{
+"at": "2026-12-13T10:00:43",
+"purpose": "review",
+"usd": 0.0014,
+"krw": 2,
+"in": 6034,
+"out": 1558,
+"search": 0,
+"model": "claude-haiku-5-5"
+},
+{
+"at": "2026-12-13T10:00:48",
+"purpose": "review",
+"usd": 0.001,
+"krw": 2,
+"in": 6034,
+"out": 888,
+"search": 0,
+"model": "claude-haiku-5-5"
 }
 ]
