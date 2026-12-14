@@ -1,0 +1,112 @@
+{
+ "category": "경제",
+ "kicker": "정년 65세 논란",
+ "headline": "이득이라더니, 청년 일자리는 계산 밖이었다",
+ "big_number": "0.4~1.5명",
+ "big_label": "작년 4월 한은, 고령 1명당 청년 감소",
+ "what": [
+  "한은 참여 외부 공동연구가 정년 65세 연장을 긍정 평가했다.",
+  "근로자·은퇴자 소비 여력이 커지고 재정도 나아진다는 내용이다.",
+  "그런데 청년 채용 감소는 계산에서 빠졌다."
+ ],
+ "numbers": [
+  {
+   "value": "25→20년",
+   "label": "85세 기준 노후 기간"
+  },
+  {
+   "value": "11→4.5%",
+   "label": "초기 소비 감소폭"
+  },
+  {
+   "value": "13→10.5",
+   "label": "GDP 대비 순부채"
+  }
+ ],
+ "details": [
+  {
+   "head": "작년 한은은 달랐다",
+   "body": "작년 4월 한은 입장에선 고령자 1명 늘 때 청년이 0.4~1.5명 줄어, 재고용을 권고했다."
+  },
+  {
+   "head": "이번 모형에서 빠진 것",
+   "body": "청년 채용·연공형 임금체계 제외, 60~64세 생산성은 동일 가정."
+  },
+  {
+   "head": "입법 일정",
+   "body": "이달 초 발의안: 2029년부터 2년마다 1세씩, 2037년 65세."
+  }
+ ],
+ "points": [
+  "한은 참여 공동연구, 정년 연장 긍정",
+  "소비 여력·재정은 개선 분석",
+  "청년 고용 영향은 계산 밖"
+ ],
+ "watch": [
+  {
+   "head": "한은 공식 입장?",
+   "body": "한은은 이번 보고서가 공식 입장이 아닌 외부 공동연구라고 선을 그었다."
+  },
+  {
+   "head": "연내 입법 쟁점",
+   "body": "노동계는 연내 입법, 경영계는 재고용·임금체계 개편 요구."
+  }
+ ],
+ "oneliner": "숫자보다 가정이 결론을 정한다",
+ "debate": {
+  "question": "정년 연장보다 재고용이 낫다?",
+  "a": "정년 연장 찬성",
+  "b": "재고용이 낫다"
+ },
+ "image_queries": [
+  "elderly office worker desk",
+  "young job seekers Seoul"
+ ],
+ "caption": "한은이 참여한 외부 공동연구에서 정년 65세 연장 효과를 분석했다는 소식에 논란이 커지고 있어요. 85세까지 산다고 가정하면 60세 퇴직은 25년치, 65세 퇴직은 20년치 생활비가 필요하고, 연구진은 근로자·은퇴자 소비 여력과 재정이 모두 나아진다고 봤습니다. 다만 청년 신규 채용 감소와 연공형 임금체계는 분석에서 빠졌고, 한은은 이번 보고서가 공식 입장이 아니라고 설명했어요. 정년 연장이 나을까요, 재고용이 나을까요? 저장해두고 친구들과 공유해 의견을 나눠보세요.",
+ "hashtags": [
+  "#정년연장",
+  "#정년65세",
+  "#한국은행",
+  "#청년고용"
+ ],
+ "sources": [
+  "경향신문",
+  "헤럴드경제",
+  "서울경제"
+ ],
+ "topic_key": "정년 65세 연장",
+ "source_title": "한국은행 \"정년 65세로 늘리면 근로자·은퇴자 모두 이득\" - MBC 뉴스",
+ "source_link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE42WFNqQ1BGV0hBUktkNHliMm5UVFRBUFRIRk0xeTdOV3RJWjVSOFRJVVpzVEI4MDlyOFRsOXI4YjZyRGMxUlBveHNYMmVJOVhQbFVvSWpMcXZ1amFpMFl6S2tuN3F2OGphRjNreDhWc2dyUFhDY0HSAXZBVV95cUxOa1l6T004RW1sdlhPb214OGQ3TlZyNlZaTldyWVE3dmxkLWlyU2dReDlWeTZ0Rkc0dlEzb2ZNM0dBd01KM1NfckhmRjZTdHc4SUdfSF9LRWNZN2lRb1pubHlOMC00QWF1OTRiTWJyY0JrN3UwNnN3?oc=5",
+ "stamp": "20261214_1800",
+ "issue_no": 162,
+ "review": [
+  {
+   "cover_ok": true,
+   "body_ok": false,
+   "text_ok": false,
+   "banned": false,
+   "issues": [
+    "2장 사진(정장 차림 여성이 'JOB' 절벽을 뛰어넘는 이미지)은 일반 스톡 이미지라 정년 연장·재고용·청년 채용 감소 내용과 직접 연결되지 않습니다.",
+    "표지 큰 숫자 '최대1.5명'은 이번 보고서 수치처럼 보이지만, 본문에서는 작년 4월 한은 입장의 수치(0.4~1.5명)로 설명되어 출처 시점이 섞여 보입니다.",
+    "본문과 캡션은 '한은이 국회에 낸 보고서', '한국은행 정년 65세 연장 보고서'라고 하면서 동시에 '한은 공식 입장이 아닌 외부 공동연구'라고 설명해 주체 표기가 모순됩니다.",
+    "표지 사진은 고령자 이미지로 기사 주제(정년 연장·고령자)와 연상이 되므로 통과로 봅니다."
+   ]
+  },
+  {
+   "cover_ok": true,
+   "body_ok": false,
+   "text_ok": true,
+   "banned": false,
+   "issues": [
+    "2장 본문 사진은 모니터 앞에서 고민하는 여성의 일반 스톡 사진으로, 정년 연장·청년 고용 주제와 직접 연결되지 않아 기사 내용을 보여주지 못함"
+   ]
+  },
+  {
+   "cover_ok": true,
+   "body_ok": true,
+   "text_ok": true,
+   "banned": false,
+   "issues": []
+  }
+ ]
+}
