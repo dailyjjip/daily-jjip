@@ -1,9 +1,9 @@
 Traceback (most recent call last):
   File "/home/runner/work/daily-jjip/daily-jjip/main.py", line 1506, in <module>
     {"generate": generate, "publish": publish, "stats": stats, "repost": repost, "reel_only": reel_only, "reel_publish": reel_publish, "comment_lines": comment_lines,
-  File "/home/runner/work/daily-jjip/daily-jjip/main.py", line 1480, in reel_publish
-    rid = ig_publish_reel(f"{base_url}/{stamp}/reel.mp4", build_caption(d), f"{base_url}/{stamp}/01.jpg")
-          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/daily-jjip/daily-jjip/main.py", line 959, in ig_publish_reel
-    raise RuntimeError(f"릴스 컨테이너 실패: {r}")
-RuntimeError: 릴스 컨테이너 실패: {'error': {'message': 'Error validating access token: Session has expired on Monday, 14-Dec-26 16:52:35 PST. The current time is Tuesday, 15-Dec-26 14:11:39 PST.', 'type': 'OAuthException', 'code': 190, 'error_subcode': 0, 'fbtrace_id': 'A9voAmU7oAI6tOnzfpRUQa_'}}
+  File "/home/runner/work/daily-jjip/daily-jjip/main.py", line 1284, in publish
+    post_id = ig_publish([f"{IMAGE_BASE_URL}/{p}" for p in d["images"]], caption)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/daily-jjip/daily-jjip/main.py", line 983, in ig_publish
+    raise RuntimeError(f"슬라이드 업로드 실패: {u} {r}")
+RuntimeError: 슬라이드 업로드 실패: https://raw.githubusercontent.com/dailyjjip/daily-jjip/main/posts/20261215_1644/01.jpg {'error': {'message': 'Error validating access token: Session has expired on Monday, 14-Dec-26 16:52:35 PST. The current time is Tuesday, 15-Dec-26 14:59:56 PST.', 'type': 'OAuthException', 'code': 190, 'error_subcode': 0, 'fbtrace_id': 'AW484X0S8J7YyOgXEyxhWhu'}}
