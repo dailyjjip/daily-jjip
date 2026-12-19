@@ -6,4 +6,4 @@ Traceback (most recent call last):
               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   File "/home/runner/work/daily-jjip/daily-jjip/main.py", line 983, in ig_publish
     raise RuntimeError(f"슬라이드 업로드 실패: {u} {r}")
-RuntimeError: 슬라이드 업로드 실패: https://raw.githubusercontent.com/dailyjjip/daily-jjip/main/posts/20261215_1644/01.jpg {'error': {'message': 'Error validating access token: Session has expired on Monday, 14-Dec-26 16:52:35 PST. The current time is Friday, 18-Dec-26 01:30:49 PST.', 'type': 'OAuthException', 'code': 190, 'error_subcode': 0, 'fbtrace_id': 'ALPhSawQnu1wbhM1kodLcoP'}}
+RuntimeError: 슬라이드 업로드 실패: https://raw.githubusercontent.com/dailyjjip/daily-jjip/main/posts/20261215_1644/01.jpg {'error': {'message': 'Error validating access token: Session has expired on Monday, 14-Dec-26 16:52:35 PST. The current time is Friday, 18-Dec-26 18:03:59 PST.', 'type': 'OAuthException', 'code': 190, 'error_subcode': 0, 'fbtrace_id': 'A05Zp_BLCEKtEQU5NjghU28'}}
