@@ -404,6 +404,11 @@
    "at": "2026-12-20T08:44:50",
    "kind": "skip_paused",
    "detail": "24시간 내 게시 실패 3회: 슬라이드 업로드 실패: https://raw.githubusercontent.com/dailyjjip/daily-jjip/main/posts/20261215_1644/01.jpg {'error': {'message'"
+  },
+  {
+   "at": "2026-12-20T09:17:45",
+   "kind": "skip_paused",
+   "detail": "24시간 내 게시 실패 3회: 슬라이드 업로드 실패: https://raw.githubusercontent.com/dailyjjip/daily-jjip/main/posts/20261215_1644/01.jpg {'error': {'message'"
   }
  ],
  "paused_until": "2026-12-21T01:53:00",
