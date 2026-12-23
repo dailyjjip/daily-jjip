@@ -1,0 +1,35 @@
+name: 인스타 토큰 자동 연장 (매주)
+
+on:
+  schedule:
+    - cron: "33 0 * * 1,4"   # 월·목 한국시간 09:33 (한 번 실패해도 며칠 안에 다시 시도)
+  workflow_dispatch: {}
+
+concurrency:
+  group: token
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: 연장
+        env:
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+        run: python ig_token.py
+      - name: 저장
+        if: always()
+        run: |
+          git config user.name "cardnews-bot"
+          git config user.email "bot@users.noreply.github.com"
+          for f in ig_token.json health.json; do [ -f "$f" ] && git add "$f"; done
+          git commit -qm "token refresh" || true
+          git pull -q --rebase --autostash && git push -q

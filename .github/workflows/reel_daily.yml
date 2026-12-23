@@ -1,8 +1,7 @@
 name: 전용 릴스 (하루 1회 자동 제작·게시)
 
 on:
-  schedule:
-    - cron: "40 2 * * *"   # 한국시간 11:40 → 점심때 받아서 올리기
+  # 2026-12-23 대표 지시: onepage.yml로 대체. 수동 실행만 가능
   workflow_dispatch: {}
 
 permissions:

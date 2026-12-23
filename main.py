@@ -10,7 +10,8 @@ from PIL import Image, ImageDraw, ImageFont, ImageFilter
 RSS_URL = "https://news.google.com/rss?hl=ko&gl=KR&ceid=KR:ko"
 MODEL = "claude-sonnet-5-5"
 IG_USER_ID = os.getenv("IG_USER_ID")
-IG_TOKEN = os.getenv("IG_ACCESS_TOKEN")
+import ig_token
+IG_TOKEN = ig_token.load()  # 자동 연장된 토큰이 있으면 그것을 사용
 IMAGE_BASE_URL = os.getenv("IMAGE_BASE_URL")              # 예: https://raw.githubusercontent.com/아이디/저장소/main/posts
 PEXELS_KEY = os.getenv("PEXELS_API_KEY")
 PIXABAY_KEY = os.getenv("PIXABAY_API_KEY")                # 무료 사진(상업적 이용 가능, 출처 표기 불필요)                  # 있으면 무료 상업용 사진 사용, 없으면 3D 아이콘
@@ -920,7 +921,7 @@ def ig_publish_reel_music(video_url, caption, cover_url=None):
     """추천 음악을 붙여 릴스 게시(페이스북 로그인 API). 반환: (게시 ID, 음악 정보)"""
     uid = fb_ig_user_id()
     audio = pick_trending_audio(uid)
-    data = {"media_type": "REELS", "video_url": video_url, "caption": caption, "share_to_feed": "false",
+    data = {"media_type": "REELS", "video_url": video_url, "caption": caption, "share_to_feed": os.getenv("REEL_SHARE_TO_FEED", "false"),
             "audio_configuration": json.dumps({"audio_id": audio["id"], "audio_volume": 100, "video_volume": 1}),
             "access_token": FB_TOKEN}
     if cover_url:
@@ -951,7 +952,7 @@ def ig_publish_reel(video_url, caption, cover_url=None):
     """릴스 게시. 피드 그리드는 캐러셀로 통일하기 위해 share_to_feed=false (릴스 탭·추천에만 노출)"""
     base = f"https://graph.instagram.com/v21.0/{IG_USER_ID or 'me'}"
     data = {"media_type": "REELS", "video_url": video_url, "caption": caption,
-            "share_to_feed": "false", "access_token": IG_TOKEN}
+            "share_to_feed": os.getenv("REEL_SHARE_TO_FEED", "false"), "access_token": IG_TOKEN}
     if cover_url:
         data["cover_url"] = cover_url
     r = create_container(base, data)
@@ -1062,7 +1063,7 @@ def load_health():
 def health_event(kind, detail=""):
     h = load_health()
     h["events"] = (h.get("events", []) + [{"at": datetime.datetime.utcnow().isoformat(timespec="seconds"),
-                                           "kind": kind, "detail": str(detail)[:300]}])[-200:]
+                                           "kind": kind, "detail": ig_token.scrub(str(detail))[:300]}])[-200:]
     json.dump(h, open(HEALTH, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     return h
 
@@ -1511,5 +1512,5 @@ if __name__ == "__main__":
          "reel_make": lambda: reel_for(sys.argv[2]),
          "reel_post": lambda: print("릴스 게시 완료:", ig_publish_reel(f"{IMAGE_BASE_URL}/{sys.argv[2]}/reel.mp4", build_caption(json.load(open(f"{OUT_DIR}/{sys.argv[2]}/data.json", encoding="utf-8"))), f"{IMAGE_BASE_URL}/{sys.argv[2]}/01.jpg"))}[sys.argv[1]]()
     except Exception:
-        open("last_error.txt", "w", encoding="utf-8").write(traceback.format_exc())
+        open("last_error.txt", "w", encoding="utf-8").write(ig_token.scrub(traceback.format_exc()))
         raise
