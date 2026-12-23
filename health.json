@@ -475,7 +475,5 @@
    "kind": "publish_fail",
    "detail": "슬라이드 업로드 실패: https://raw.githubusercontent.com/dailyjjip/daily-jjip/main/posts/20261215_1644/01.jpg {'error': {'message': 'Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.', 'type': 'OAut"
   }
- ],
- "paused_until": "2026-12-24T03:18:45",
- "pause_reason": "24시간 내 게시 실패 3회: 슬라이드 업로드 실패: https://raw.githubusercontent.com/dailyjjip/daily-jjip/main/posts/20261215_1644/01.jpg {'error': {'message'"
+ ]
 }
