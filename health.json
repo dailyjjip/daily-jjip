@@ -464,6 +464,11 @@
    "at": "2026-12-22T10:07:38",
    "kind": "publish_fail",
    "detail": "슬라이드 업로드 실패: https://raw.githubusercontent.com/dailyjjip/daily-jjip/main/posts/20261215_1644/01.jpg {'error': {'message': 'Error validating access token: Session has expired on Monday, 14-Dec-26 16:52:35 PST. The current time is Tuesday, 22-Dec-26 02:07:38 PST.', 'type': 'OAuthException', 'code': 19"
+  },
+  {
+   "at": "2026-12-23T03:18:22",
+   "kind": "skip_paused",
+   "detail": "24시간 내 게시 실패 3회: 슬라이드 업로드 실패: https://raw.githubusercontent.com/dailyjjip/daily-jjip/main/posts/20261215_1644/01.jpg {'error': {'message'"
   }
  ],
  "paused_until": "2026-12-23T10:07:38",
