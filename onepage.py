@@ -246,6 +246,13 @@ def look_check(client, png):
 def make():
     if os.path.exists(PENDING):
         os.remove(PENDING)
+    # GitHub 예약 실행은 몇 시간씩 밀려 한꺼번에 몰릴 수 있음 → 직전 게시 후 MIN_GAP_MIN분 안이면 이번 회차는 건너뜀
+    gap = int(os.getenv("MIN_GAP_MIN", "150"))
+    rh = json.load(open(HIST, encoding="utf-8")) if os.path.exists(HIST) else []
+    last = max((x["date"] for x in rh if x.get("format") == "onepage"), default=None)
+    if last and datetime.datetime.utcnow() - datetime.datetime.strptime(last, "%Y%m%d_%H%M") < datetime.timedelta(minutes=gap):
+        print(f"직전 게시({last} UTC) 후 {gap}분이 안 됨 → 이번 회차 건너뜀")
+        return
     if not M.guard_ok("onepage"):
         return
     client = None
