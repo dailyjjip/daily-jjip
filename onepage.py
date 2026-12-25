@@ -247,6 +247,12 @@ def make():
     if os.path.exists(PENDING):
         os.remove(PENDING)
     # GitHub 예약 실행은 몇 시간씩 밀려 한꺼번에 몰릴 수 있음 → 직전 게시 후 MIN_GAP_MIN분 안이면 이번 회차는 건너뜀
+    # 12/25: GitHub 지연으로 01:54·04:31(한국시간)에 올라간 릴스 조회가 21·76회로 낮음 → 새벽에는 게시하지 않음
+    qa, qb = (int(x) for x in os.getenv("QUIET_HOURS_KST", "0-6").split("-"))
+    kst_hour = (datetime.datetime.utcnow() + datetime.timedelta(hours=9)).hour
+    if qa <= kst_hour <= qb:
+        print(f"한국시간 {kst_hour}시는 새벽 휴식 시간({qa}~{qb}시) → 이번 회차 건너뜀")
+        return
     gap = int(os.getenv("MIN_GAP_MIN", "150"))
     rh = json.load(open(HIST, encoding="utf-8")) if os.path.exists(HIST) else []
     last = max((x["date"] for x in rh if x.get("format") == "onepage"), default=None)
