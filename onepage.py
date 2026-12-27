@@ -15,7 +15,7 @@ W, H, L, R = 1080, 1920, 64, 1016
 BLACK = M.FONT_BLACK
 PENDING = "onepage_pending.json"
 HIST = "reels_history.json"
-SEC = 4
+SEC = 6
 PAID = os.getenv("ONEPAGE_PAID", "false") == "true"  # 대표 지시 12/23: 예산 지원 없음 → 유료 AI 호출 금지가 기본
 
 
@@ -39,6 +39,8 @@ def check_spec(d):
         e.append("hashtags 3개 이상")
     if any(len(r) != n for r in d["rows"]):
         e.append("rows의 칸 수가 columns와 다름")
+    if d.get("pin") and len(d["pin"]) > 12:
+        e.append("pin 12자 이내")
     for k, lim in (("title1", 14), ("title2", 11), ("sub", 38), ("note", 38), ("source", 44)):
         if len(d[k]) > lim:
             e.append(f"{k} {len(d[k])}자 → {lim}자 이내")
@@ -57,7 +59,26 @@ def fit(dr, text, path, size, width, low=22):
     return M.font(path, size)
 
 
-def render(d, path):
+def sticker(im, text, box_right, y_center, avoid_left):
+    """찝 스티커: 살짝 기운 노란 딱지에 한 줄(사람 손으로 붙인 느낌). 자리가 없으면 False"""
+    for size in (40, 36, 32, 30):
+        f = M.font(BLACK, size)
+        tw = ImageDraw.Draw(im).textlength(text, font=f)
+        w, h = int(tw + 48), int(size * 1.95)
+        if box_right - avoid_left >= w * 0.97 + 10:
+            break
+    else:
+        return False
+    tag = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+    td = ImageDraw.Draw(tag)
+    td.rounded_rectangle((0, 0, w - 1, h - 1), radius=14, fill="#FFFFFF", outline="#111111", width=4)
+    td.text((w / 2, h / 2 + 1), text, font=f, fill="#E8002D", anchor="mm")
+    tag = tag.rotate(6, expand=True, resample=Image.BICUBIC)
+    im.paste(tag, (int(box_right - tag.width), int(y_center - tag.height / 2)), tag)
+    return True
+
+
+def render(d, path, show_highlight=True):
     """1080x1920. 인스타 버튼·캡션에 가리지 않게 y 240~1600 안에만 그린다."""
     im = Image.new("RGB", (W, H), BG)
     dr = ImageDraw.Draw(im)
@@ -72,6 +93,11 @@ def render(d, path):
     dr.rectangle((L - 10, 418, L + dr.textlength(d["title2"], font=f2) + 28, 532), fill=YELLOW)
     t(L + 8, 473, d["title2"], f2, BG)
     t(L, 584, d["sub"], fit(dr, d["sub"], M.SANS_B, 34, R - L), "#DDDDDD")
+    if d.get("pin"):  # 원고의 '찝 포인트' 한 마디(12자 안팎) — 제목 오른쪽 빈자리에
+        f1 = fit(dr, d["title1"], BLACK, 80, R - L)
+        (sticker(im, d["pin"], R + 10, 475, L + dr.textlength(d["title2"], font=f2) + 40)
+         or sticker(im, d["pin"], R + 10, 362, L + dr.textlength(d["title1"], font=f1) + 30))
+        dr = ImageDraw.Draw(im)
 
     rows, cols, n = d["rows"], d["columns"], len(d["columns"])
     y0, head, bottom = 628, 62, 1412
@@ -91,7 +117,7 @@ def render(d, path):
     fonts = [col_font(0, big - 4, M.SANS_B), col_font(1, big, BLACK)]
     if n == 3:
         fonts.append(col_font(2, big - 6, M.SANS_B))
-    y, hl = y0 + head, d.get("highlight", -1)
+    y, hl = y0 + head, d.get("highlight", -1) if show_highlight else -1
     for k, r in enumerate(rows):
         on = k == hl
         if on:
@@ -198,11 +224,22 @@ h1{{color:#FFE000;font-size:22px}}.b{{display:block;background:#222;border-radiu
 <body><h1>@daily.jjip 게시물 속 링크</h1>{items}<p>{AD_NOTICE}</p></body></html>""")
 
 
-def make_video(png, out):
-    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-loop", "1", "-t", str(SEC), "-i", png,
+def make_video(png, out, d=None):
+    """6초: 처음 1.2초는 강조 없이 → 강조 줄이 켜지고 화면이 천천히 다가감(정지 화면보다 끝까지 보게)"""
+    first = png
+    if d is not None and d.get("highlight", -1) >= 0:
+        first = png.replace(".jpg", "_a.jpg")
+        render(d, first, show_highlight=False)
+    zoom = ("zoompan=z='min(1+0.0005*on,1.06)':d=1:x='iw/2-(iw/zoom/2)':y='(ih*0.42)-(ih/zoom*0.42)'"
+            ":s=1080x1920:fps=30")
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error",
+                    "-loop", "1", "-t", "1.2", "-i", first, "-loop", "1", "-t", str(SEC - 1.2), "-i", png,
                     "-f", "lavfi", "-t", str(SEC), "-i", "anullsrc=channel_layout=stereo:sample_rate=44100",
-                    "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-pix_fmt", "yuv420p", "-r", "30",
+                    "-filter_complex", f"[0:v][1:v]concat=n=2:v=1[c];[c]fps=30,{zoom},format=yuv420p[v]",
+                    "-map", "[v]", "-map", "2:a", "-c:v", "libx264", "-preset", "veryfast", "-crf", "18",
                     "-c:a", "aac", "-shortest", "-movflags", "+faststart", out], check=True)
+    if first != png and os.path.exists(first):
+        os.remove(first)
 
 
 # ---------- 성과 학습 ----------
@@ -307,7 +344,8 @@ JSON만 출력:
  "highlight": 가장 많은 사람에게 해당하는 줄 번호(0부터, 없으면 -1),
  "note": "계산 조건이나 꼭 알아야 할 예외 38자 이내", "source": "기관명과 날짜 44자 이내",
  "source_urls": ["확인한 주소 1~4개"],
- "caption": "3개 문단, 문단 사이 빈 줄. ①첫 문장 25자 안팎: 사람들이 검색할 핵심어 + 가장 놀라운 숫자 ②표에 없는 맥락 2~3문장: 누가 해당되고 언제부터이며 무엇을 하면 되는지, 어려운 말은 풀어서 ③저장하거나 특정한 사람에게 보낼 이유 한 문장. 댓글로 답하기 쉬운 질문을 붙여도 됨. 이모지·과장 광고 말투 금지",
+ "pin": "제목 옆 손글씨 스티커 한 마디 12자 이내(가장 놀라운 지점·함정·대상, 예: '종각역 패스', '64년생 내년!')",
+ "caption": "친구가 단톡에 알려 주듯 쓰기. 첫 줄은 '누가 지금 뭘 해야/알아야 하는지' 한 줄 훅(손해·마감·내 위치). 짧은 줄과 빈 줄로 끊고, 표에 없는 함정이나 헷갈리는 포인트 1개를 꼭 찝기. 말투는 '~요/~예요' 구어, 문장 길이를 섞고 매번 같은 구조·같은 끝맺음 금지. '~하는 편이 좋습니다', '다만', 줄표(—), '정리해 드립니다', '알아보겠습니다' 같은 AI 말투 금지. 이모지는 없거나 1개. 끝은 보낼 사람을 구체적으로(가족 단톡, 알바하는 친구 등). 숫자는 표와 똑같이",
  "hashtags": ["#태그 5개: 주제 핵심어 2개, 해당되는 사람 1개(예: #직장인), 분야 1개(예: #재테크), 시기나 화제 1개. 내용과 무관한 인기 태그 금지"]}}"""
 
 
@@ -408,7 +446,7 @@ def make():
     if not v.get("ok"):
         M.health_event("review_reject", f"onepage 화면 {v.get('issues')}")
         return
-    make_video(img, os.path.join(out, "reel.mp4"))
+    make_video(img, os.path.join(out, "reel.mp4"), d)
     feed_image(img, os.path.join(out, "feed.jpg"))
     d["post_kind"] = post_kind()
     ad = pick_ad(d) if d["post_kind"] == "feed" else None  # 광고 장표는 사진 게시물에만(릴스엔 붙일 수 없음)
@@ -429,7 +467,7 @@ def caption(d):
     ad = d.get("ad_used")
     head = f"[광고] {ad.get('notice') or AD_NOTICE}\n\n" if ad else ""  # 광고 표시는 캡션 첫 줄(더보기 전에 보이게)
     tail = f"\n\n🛒 {ad['title']}: 프로필 링크에서 보기" if ad else ""
-    return (f"{head}{d['caption'].strip()}\n\n출처: {d['source']}{tail}\n📌 돈·생활 정보 한 장 정리 {M.HANDLE}"
+    return (f"{head}{d['caption'].strip()}{tail}\n\n(출처 {d['source']})"
             f"\n\n{' '.join(clean_tags(d['hashtags']))}")
 
 
@@ -491,7 +529,7 @@ if __name__ == "__main__":
             assert not check_spec(spec), check_spec(spec)
             os.makedirs(sys.argv[3], exist_ok=True)
             render(spec, os.path.join(sys.argv[3], "01.jpg"))
-            make_video(os.path.join(sys.argv[3], "01.jpg"), os.path.join(sys.argv[3], "reel.mp4"))
+            make_video(os.path.join(sys.argv[3], "01.jpg"), os.path.join(sys.argv[3], "reel.mp4"), spec)
             feed_image(os.path.join(sys.argv[3], "01.jpg"), os.path.join(sys.argv[3], "feed.jpg"))
             ad = pick_ad(spec)
             if ad:
