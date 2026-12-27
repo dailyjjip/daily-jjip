@@ -1,4 +1,4 @@
-"""찝프레스 '한 장 정리표' 4초 릴스 (2026-12-23 대표 지시로 캐러셀을 대체).
+"""찝프레스 '한 장 정리표' (12/28 대표 지시: 릴스 대신 피드 사진 게시물, 광고 장표는 맨 뒤, 하루 1~2개).
 
 make    : onepage_queue 의 원고 1개 → 표 1장 렌더 → 4초 영상 (유료 AI 호출 없음)
           ONEPAGE_PAID=true 일 때만 원고가 없으면 API로 직접 취재·재확인
@@ -105,6 +105,97 @@ def render(d, path):
     src = "출처: " + d["source"]
     t(L, y + 98, src, fit(dr, src, M.SANS_R, 27, R - L), GRAY)
     im.save(path, quality=95)
+
+
+# ---------- 피드 게시물(4:5) + 광고 장표 ----------
+FEED_BOX = (0, 200, 1080, 1550)  # 표 영역(y 240~1530)을 1080x1350(인스타 피드 4:5)으로 자름
+ADS = "ads.json"  # 대표가 넣는 광고 목록(쿠팡 파트너스 등). 비어 있으면 광고 장표 없이 표 1장만 게시
+AD_NOTICE = "이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+
+
+def feed_image(png, out):
+    Image.open(png).convert("RGB").crop(FEED_BOX).save(out, quality=95)
+
+
+MIX = os.getenv("ONEPAGE_MIX", "mix")  # mix: 하루 사진 게시물 1 + 릴스 1 (대표 12/28) / feed: 게시물만 / reel: 릴스만
+
+
+def post_kind():
+    """오늘(한국시간) 이미 올린 종류를 보고 이번 회차 종류를 정함. mix면 게시물 먼저, 다음은 릴스"""
+    if MIX in ("feed", "reel"):
+        return MIX
+    kst = lambda s: datetime.datetime.strptime(s, "%Y%m%d_%H%M") + datetime.timedelta(hours=9)
+    today = (datetime.datetime.utcnow() + datetime.timedelta(hours=9)).date()
+    rh = json.load(open(HIST, encoding="utf-8")) if os.path.exists(HIST) else []
+    done = [x.get("kind", "reel") for x in rh if x.get("format") == "onepage" and kst(x["date"]).date() == today]
+    return "reel" if "feed" in done else "feed"
+
+
+def pick_ad(d):
+    """원고에 ad가 있으면 그것, 없으면 ads.json에서 주제 키워드가 겹치는 것 → 없으면 순서대로 돌려 씀"""
+    if d.get("ad"):
+        return d["ad"]
+    try:
+        ads = [a for a in json.load(open(ADS, encoding="utf-8")).get("ads", []) if a.get("link") and a.get("title")]
+    except Exception:
+        return None
+    if not ads:
+        return None
+    words = set(str(d.get("topic_key", "")).split())
+    hit = [a for a in ads if words & set(a.get("keywords", []))]
+    n = len(json.load(open(HIST, encoding="utf-8"))) if os.path.exists(HIST) else 0
+    return (hit or ads)[n % len(hit or ads)]
+
+
+def render_ad(ad, path):
+    """광고 장표(1080x1350). 광고임을 맨 위에 크게 표시(표시광고법·공정위 추천보증 심사지침)"""
+    w, h = 1080, 1350
+    im = Image.new("RGB", (w, h), BG)
+    dr = ImageDraw.Draw(im)
+    t = lambda x, y, s, f, c, a="lm": dr.text((x, y), s, font=f, fill=c, anchor=a)
+    tag = ad.get("label") or "광고 · 쿠팡 파트너스"
+    f = M.font(M.SANS_B, 34)
+    dr.rectangle((L - 10, 70, L + dr.textlength(tag, font=f) + 30, 130), fill=YELLOW)
+    t(L + 10, 100, tag, f, BG)
+    t(R, 100, M.HANDLE, M.font(M.SANS_B, 30), YELLOW, "rm")
+    if ad.get("image") and os.path.exists(ad["image"]):  # 쿠팡이 제공하는 상품 이미지만(대표가 넣은 파일)
+        p = Image.open(ad["image"]).convert("RGB")
+        p.thumbnail((R - L, 640))
+        im.paste(p, ((w - p.width) // 2, 170 + (640 - p.height) // 2))
+        y = 860
+    else:
+        y = 520
+    t(L, y, ad["title"], fit(dr, ad["title"], BLACK, 72, R - L), WHITE)
+    if ad.get("desc"):
+        t(L, y + 90, ad["desc"], fit(dr, ad["desc"], M.SANS_B, 40, R - L), "#DDDDDD")
+    btn = "프로필 링크에서 보기"
+    fb = M.font(BLACK, 48)
+    dr.rectangle((L, y + 160, L + dr.textlength(btn, font=fb) + 60, y + 260), fill=YELLOW)
+    t(L + 30, y + 210, btn, fb, BG)
+    notice = ad.get("notice") or AD_NOTICE
+    t(L, h - 70, notice, fit(dr, notice, M.SANS_R, 26, R - L), GRAY)
+    im.save(path, quality=95)
+
+
+def update_links(ad, d):
+    """프로필 링크용 페이지(links/index.html): 최근 광고 링크를 쌓아 둠. 대표가 프로필 링크를 이 주소로 한 번만 설정"""
+    os.makedirs("links", exist_ok=True)
+    p = "links/ads_log.json"
+    log = json.load(open(p, encoding="utf-8")) if os.path.exists(p) else []
+    log = [x for x in log if x["link"] != ad["link"]]
+    log.insert(0, {"title": ad["title"], "link": ad["link"], "post": d["headline"], "label": ad.get("label") or "광고 · 쿠팡 파트너스"})
+    log = log[:20]
+    json.dump(log, open(p, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    import html
+    items = "\n".join(f'<a class="b" href="{html.escape(x["link"])}" rel="sponsored nofollow">'
+                      f'<small>{html.escape(x["label"])}</small><b>{html.escape(x["title"])}</b>'
+                      f'<span>{html.escape(x["post"])}</span></a>' for x in log)
+    open("links/index.html", "w", encoding="utf-8").write(f"""<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>데일리찝 링크</title>
+<style>body{{background:#111;color:#fff;font-family:sans-serif;max-width:560px;margin:0 auto;padding:24px}}
+h1{{color:#FFE000;font-size:22px}}.b{{display:block;background:#222;border-radius:10px;padding:14px;margin:10px 0;color:#fff;text-decoration:none}}
+.b small{{color:#FFE000;display:block}}.b span{{color:#aaa;font-size:13px}}p{{color:#888;font-size:12px}}</style></head>
+<body><h1>@daily.jjip 게시물 속 링크</h1>{items}<p>{AD_NOTICE}</p></body></html>""")
 
 
 def make_video(png, out):
@@ -318,15 +409,41 @@ def make():
         M.health_event("review_reject", f"onepage 화면 {v.get('issues')}")
         return
     make_video(img, os.path.join(out, "reel.mp4"))
+    feed_image(img, os.path.join(out, "feed.jpg"))
+    d["post_kind"] = post_kind()
+    ad = pick_ad(d) if d["post_kind"] == "feed" else None  # 광고 장표는 사진 게시물에만(릴스엔 붙일 수 없음)
+    json.dump(d, open(os.path.join(out, "data.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    if ad:
+        render_ad(ad, os.path.join(out, "ad.jpg"))
+        update_links(ad, d)
+        d["ad_used"] = ad
+        json.dump(d, open(os.path.join(out, "data.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     rh = json.load(open(HIST, encoding="utf-8")) if os.path.exists(HIST) else []
-    rh.append({"date": stamp, "format": "onepage", "headline": d["headline"], "topic_key": d["topic_key"]})
+    rh.append({"date": stamp, "format": "onepage", "kind": d["post_kind"], "headline": d["headline"], "topic_key": d["topic_key"]})
     json.dump(rh, open(HIST, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     json.dump({"stamp": stamp}, open(PENDING, "w"))
     print("완성:", d["headline"])
 
 
 def caption(d):
-    return f"{d['caption'].strip()}\n\n출처: {d['source']}\n📌 돈·생활 정보 한 장 정리 {M.HANDLE}\n\n{' '.join(clean_tags(d['hashtags']))}"
+    ad = d.get("ad_used")
+    head = f"[광고] {ad.get('notice') or AD_NOTICE}\n\n" if ad else ""  # 광고 표시는 캡션 첫 줄(더보기 전에 보이게)
+    tail = f"\n\n🛒 {ad['title']}: 프로필 링크에서 보기" if ad else ""
+    return (f"{head}{d['caption'].strip()}\n\n출처: {d['source']}{tail}\n📌 돈·생활 정보 한 장 정리 {M.HANDLE}"
+            f"\n\n{' '.join(clean_tags(d['hashtags']))}")
+
+
+def ig_publish_image(url, cap):
+    """사진 1장 피드 게시물"""
+    base = f"https://graph.instagram.com/v21.0/{M.IG_USER_ID or 'me'}"
+    r = M.create_container(base, {"image_url": url, "caption": cap, "access_token": M.IG_TOKEN})
+    if "id" not in r:
+        raise RuntimeError(f"사진 게시물 생성 실패: {r}")
+    M.time.sleep(15)
+    r2 = M.requests.post(f"{base}/media_publish", data={"creation_id": r["id"], "access_token": M.IG_TOKEN}).json()
+    if "id" not in r2:
+        raise RuntimeError(f"사진 게시 실패: {r2}")
+    return r2["id"]
 
 
 def publish():
@@ -338,13 +455,18 @@ def publish():
         print("DRY_RUN → 게시 생략")
         return
     try:
-        rid = None
-        if M.FB_TOKEN:
-            try:
-                rid, _ = M.ig_publish_reel_music(f"{base}/reel.mp4", caption(d), f"{base}/01.jpg")
-            except Exception as e:
-                M.health_event("music_fail", e)
-        rid = rid or M.ig_publish_reel(f"{base}/reel.mp4", caption(d), f"{base}/01.jpg")
+        if d.get("post_kind", "reel") == "reel":
+            rid = None
+            if M.FB_TOKEN:
+                try:
+                    rid, _ = M.ig_publish_reel_music(f"{base}/reel.mp4", caption(d), f"{base}/01.jpg")
+                except Exception as e:
+                    M.health_event("music_fail", e)
+            rid = rid or M.ig_publish_reel(f"{base}/reel.mp4", caption(d), f"{base}/01.jpg")
+        elif d.get("ad_used"):  # 표 → 맨 뒤 광고 장표, 넘겨보기 게시물
+            rid = M.ig_publish([f"{base}/feed.jpg", f"{base}/ad.jpg"], caption(d))
+        else:
+            rid = ig_publish_image(f"{base}/feed.jpg", caption(d))
     except Exception as e:
         h = M.health_event("publish_fail", f"onepage {e}")
         cut = (datetime.datetime.utcnow() - datetime.timedelta(hours=24)).isoformat()
@@ -370,6 +492,10 @@ if __name__ == "__main__":
             os.makedirs(sys.argv[3], exist_ok=True)
             render(spec, os.path.join(sys.argv[3], "01.jpg"))
             make_video(os.path.join(sys.argv[3], "01.jpg"), os.path.join(sys.argv[3], "reel.mp4"))
+            feed_image(os.path.join(sys.argv[3], "01.jpg"), os.path.join(sys.argv[3], "feed.jpg"))
+            ad = pick_ad(spec)
+            if ad:
+                render_ad(ad, os.path.join(sys.argv[3], "ad.jpg"))
         else:
             {"make": make, "publish": publish}[sys.argv[1]]()
     except Exception:

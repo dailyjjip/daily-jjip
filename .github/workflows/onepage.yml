@@ -1,4 +1,4 @@
-name: 한 장 정리표 릴스 (하루 3개 자동 제작·게시)
+name: 한 장 정리표 (하루 2개 — 사진 게시물 1·광고 장표 + 릴스 1, 대표 12/28)
 
 on:
   schedule:            # 한국시간 07:23 / 11:47 / 18:53. GitHub 사정으로 늦어질 수 있음
@@ -25,7 +25,8 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 40
     env:
-      DAILY_CAP: "3"
+      DAILY_CAP: ${{ vars.ONEPAGE_DAILY_CAP || '2' }}   # 대표 12/28 "하루 2개" (1개로 줄이려면 변수 ONEPAGE_DAILY_CAP=1)
+      ONEPAGE_MIX: ${{ vars.ONEPAGE_MIX || 'mix' }}       # mix=게시물1+릴스1 / feed=게시물만 / reel=릴스만
       REEL_SHARE_TO_FEED: "true"
       ONEPAGE_PAID: ${{ vars.ONEPAGE_PAID || 'false' }}   # 예산 승인 전까지 false (API 비용 0원)
       ANTHROPIC_API_KEY: ${{ vars.ONEPAGE_PAID == 'true' && secrets.ANTHROPIC_API_KEY || '' }}
@@ -49,7 +50,7 @@ jobs:
         run: python onepage.py make
       - name: 영상 올리기 (공개 주소)
         run: |
-          git add -A reels onepage_queue reels_history.json topics.json health.json costs.json
+          git add -A reels links onepage_queue reels_history.json topics.json health.json costs.json
           git commit -qm "onepage: $(date -u +%Y%m%d_%H%M)" || true
           git pull -q --rebase --autostash && git push -q
           sleep 20
@@ -59,6 +60,6 @@ jobs:
       - name: 기록 저장
         if: always()
         run: |
-          for f in reels_history.json health.json costs.json topics.json last_error.txt; do [ -f "$f" ] && git add "$f"; done
+          for f in links/index.html links/ads_log.json reels_history.json health.json costs.json topics.json last_error.txt; do [ -f "$f" ] && git add "$f"; done
           git commit -qm "onepage record" || true
           git pull -q --rebase --autostash && git push -q || true
