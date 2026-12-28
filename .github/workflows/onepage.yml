@@ -50,7 +50,8 @@ jobs:
         run: python onepage.py make
       - name: 영상 올리기 (공개 주소)
         run: |
-          git add -A reels links onepage_queue reels_history.json topics.json health.json costs.json
+          # 12/28: links 폴더는 광고가 생겨야 만들어짐 → 없는 경로를 git add 하면 이 단계가 실패해 게시가 막혔음. 있는 것만 추가
+          for f in reels links onepage_queue reels_history.json topics.json health.json costs.json; do if [ -e "$f" ]; then git add -A "$f"; fi; done
           git commit -qm "onepage: $(date -u +%Y%m%d_%H%M)" || true
           git pull -q --rebase --autostash && git push -q
           sleep 20
@@ -60,6 +61,6 @@ jobs:
       - name: 기록 저장
         if: always()
         run: |
-          for f in links/index.html links/ads_log.json reels_history.json health.json costs.json topics.json last_error.txt; do [ -f "$f" ] && git add "$f"; done
+          for f in links/index.html links/ads_log.json reels_history.json health.json costs.json topics.json last_error.txt; do if [ -f "$f" ]; then git add "$f"; fi; done
           git commit -qm "onepage record" || true
           git pull -q --rebase --autostash && git push -q || true
