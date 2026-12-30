@@ -39,9 +39,17 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: |
-          sudo apt-get update && sudo apt-get install -y fonts-noto-cjk fonts-noto-cjk-extra ffmpeg
           git config user.name "cardnews-bot"
           git config user.email "bot@users.noreply.github.com"
+      - name: 글꼴·ffmpeg 설치
+        # 12/30: 02:35 회차에서 apt-get이 40분 멈춰 작업 전체가 시간 초과로 취소됨 → 한 번에 최대 7분, 3번까지 다시 시도
+        timeout-minutes: 25
+        run: |
+          for i in 1 2 3; do
+            if sudo timeout 180 apt-get update -o Acquire::Retries=3 && sudo timeout 240 apt-get install -y -o Acquire::Retries=3 fonts-noto-cjk fonts-noto-cjk-extra ffmpeg; then break; fi
+            echo "apt 재시도 $i"; sleep 20
+          done
+          fc-list | grep -qi "Noto Sans CJK" && command -v ffmpeg
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
