@@ -23,7 +23,7 @@ permissions:
 jobs:
   reel:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 50
     env:
       DAILY_CAP: ${{ vars.ONEPAGE_DAILY_CAP || '2' }}   # 대표 12/28 "하루 2개" (1개로 줄이려면 변수 ONEPAGE_DAILY_CAP=1)
       ONEPAGE_MIX: ${{ vars.ONEPAGE_MIX || 'mix' }}       # mix=게시물1+릴스1 / feed=게시물만 / reel=릴스만
@@ -41,15 +41,24 @@ jobs:
       - run: |
           git config user.name "cardnews-bot"
           git config user.email "bot@users.noreply.github.com"
+      - name: 설치 파일 캐시(글꼴·ffmpeg)
+        # 1/1: 12/31 21:37 회차가 미러 속도(약 0.5MB/s)로 275MB를 4분 안에 못 받아 3번 모두 실패 → 받은 .deb를 캐시해 다음부터 다시 받지 않음
+        uses: actions/cache@v4
+        with:
+          path: ~/apt-debs
+          key: apt-debs-noto-ffmpeg-${{ runner.os }}-v1
       - name: 글꼴·ffmpeg 설치
-        # 12/30: 02:35 회차에서 apt-get이 40분 멈춰 작업 전체가 시간 초과로 취소됨 → 한 번에 최대 7분, 3번까지 다시 시도
-        timeout-minutes: 25
+        # 12/30: apt-get이 40분 멈춘 적이 있어 한 번에 시간 제한·3번 재시도. 받다 만 파일은 다음 시도에서 이어 받음
+        timeout-minutes: 34
         run: |
+          mkdir -p ~/apt-debs
+          if ls ~/apt-debs/*.deb >/dev/null 2>&1; then sudo cp ~/apt-debs/*.deb /var/cache/apt/archives/; echo "캐시 $(ls ~/apt-debs/*.deb | wc -l)개"; fi
           for i in 1 2 3; do
-            if sudo timeout 180 apt-get update -o Acquire::Retries=3 && sudo timeout 240 apt-get install -y -o Acquire::Retries=3 fonts-noto-cjk fonts-noto-cjk-extra ffmpeg; then break; fi
+            if sudo timeout 180 apt-get update -o Acquire::Retries=3 && sudo timeout 420 apt-get install -y --no-install-recommends -o Acquire::Retries=3 -o APT::Keep-Downloaded-Packages=true fonts-noto-cjk fonts-noto-cjk-extra ffmpeg; then break; fi
             echo "apt 재시도 $i"; sleep 20
           done
           fc-list | grep -qi "Noto Sans CJK" && command -v ffmpeg
+          cp -n /var/cache/apt/archives/*.deb ~/apt-debs/ 2>/dev/null || true
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
